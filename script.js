@@ -3,22 +3,32 @@
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+  const store = {
+    get(k) { try { return store.get(k); } catch (e) { return null; } },
+    set(k, v) { try { store.set(k, v); } catch (e) { /* private mode */ } }
+  };
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Loading Screen ---------- */
   const loader = document.getElementById('loader');
-  window.addEventListener('load', () => {
-    setTimeout(() => {
-      if (loader) loader.classList.add('loader-hidden');
-    }, 350);
-  });
+  let loaderHidden = false;
+  function hideLoader() {
+    if (loaderHidden) return;
+    loaderHidden = true;
+    if (loader) loader.classList.add('loader-hidden');
+  }
+  window.addEventListener('load', () => setTimeout(hideLoader, 350));
+  /* Fallback: never trap the visitor behind the loader if a slow
+     third-party image delays the window load event. */
+  setTimeout(hideLoader, 2500);
 
   /* ---------- Theme Toggle ---------- */
   const themeToggle = document.getElementById('theme-toggle');
   const html = document.documentElement;
 
-  if (localStorage.getItem('theme') === 'dark') {
+  if (store.get('theme') === 'dark') {
     html.classList.add('dark');
-  } else if (!localStorage.getItem('theme') &&
+  } else if (!store.get('theme') &&
              window.matchMedia('(prefers-color-scheme: dark)').matches) {
     html.classList.add('dark');
   }
@@ -26,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
       html.classList.toggle('dark');
-      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+      store.set('theme', html.classList.contains('dark') ? 'dark' : 'light');
     });
   }
 
@@ -112,15 +122,15 @@ document.addEventListener('DOMContentLoaded', () => {
   function setSpecialMode(activeKey, persist) {
     applySpecialMode(activeKey);
     if (persist) {
-      localStorage.setItem('specialMode', activeKey || 'none');
+      store.set('specialMode', activeKey || 'none');
     }
   }
 
   function migrateLegacySpecialMode() {
-    const stored = localStorage.getItem('specialMode');
+    const stored = store.get('specialMode');
     if (stored === 'terminal') return 'none';
-    if (stored) return stored;
-    if (localStorage.getItem('creativeMode') === 'on') return 'creative';
+    if (stored && specialModes[stored]) return stored;
+    if (store.get('creativeMode') === 'on') return 'creative';
     return 'none';
   }
 
@@ -142,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
   modeOptions.forEach(opt => {
     opt.addEventListener('click', () => {
       const nextKey = opt.getAttribute('data-mode') || 'none';
-      const currentKey = localStorage.getItem('specialMode') || 'none';
+      const currentKey = store.get('specialMode') || 'none';
 
       closeModeDropdown();
 
@@ -177,7 +187,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (mobileMenuBtn && mobileMenu) {
     mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('open');
+      const isOpen = mobileMenu.classList.toggle('open');
+      mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       const icon = mobileMenuBtn.querySelector('i');
       if (icon) {
         icon.classList.toggle('fa-bars');
@@ -188,6 +199,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         mobileMenu.classList.remove('open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
         const icon = mobileMenuBtn.querySelector('i');
         if (icon) {
           icon.classList.add('fa-bars');
@@ -205,7 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = document.querySelector(targetId);
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
       }
     });
   });
@@ -230,7 +242,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const typingEl = document.getElementById('typing-text');
   const typingWords = ['Artificial Intelligence', 'Machine Learning', 'Natural Language Processing', 'Computer Vision'];
 
-  if (typingEl) {
+  if (typingEl && reducedMotion) {
+    typingEl.textContent = typingWords[0];
+  } else if (typingEl) {
     let wordIndex = 0;
     let charIndex = 0;
     let deleting = false;
@@ -269,6 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const el = entry.target;
       const target = parseInt(el.getAttribute('data-count'), 10);
       const suffix = el.getAttribute('data-suffix') || '';
+      if (reducedMotion) { el.textContent = target + suffix; countObserver.unobserve(el); return; }
       const duration = 1400;
       const start = performance.now();
 
@@ -314,8 +329,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   filterButtons.forEach(btn => {
     btn.addEventListener('click', () => {
-      filterButtons.forEach(b => b.classList.remove('active'));
+      filterButtons.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
       btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
       activeFilter = btn.getAttribute('data-filter');
       applyProjectFilters();
     });
@@ -335,6 +351,7 @@ document.addEventListener('DOMContentLoaded', () => {
     videoFrameWrap.innerHTML = `<iframe src="https://www.youtube.com/embed/${youtubeId}?autoplay=1&rel=0" title="Project demo video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
     videoModal.classList.add('open');
     document.body.style.overflow = 'hidden';
+    if (videoModalClose) videoModalClose.focus();
   }
 
   function closeVideoModal() {
@@ -342,11 +359,21 @@ document.addEventListener('DOMContentLoaded', () => {
     videoModal.classList.remove('open');
     videoFrameWrap.innerHTML = '';
     document.body.style.overflow = '';
+    if (lastVideoTrigger) lastVideoTrigger.focus();
   }
 
+  let lastVideoTrigger = null;
   document.querySelectorAll('[data-youtube-id]').forEach(trigger => {
     trigger.addEventListener('click', () => {
+      lastVideoTrigger = trigger;
       openVideoModal(trigger.getAttribute('data-youtube-id'));
+    });
+    trigger.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        lastVideoTrigger = trigger;
+        openVideoModal(trigger.getAttribute('data-youtube-id'));
+      }
     });
   });
 
@@ -359,40 +386,6 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeVideoModal();
   });
-
-  /* ---------- Resume Download Tracking ---------- */
-  const resumeLinks = document.querySelectorAll('.resume-download-link');
-
-  function bumpCounter(namespace, key) {
-    return fetch(`https://api.countapi.xyz/hit/${namespace}/${key}`)
-      .then(res => res.json())
-      .then(data => data.value)
-      .catch(() => {
-        const localKey = `${namespace}-${key}`;
-        const current = parseInt(localStorage.getItem(localKey) || '0', 10) + 1;
-        localStorage.setItem(localKey, current);
-        return current;
-      });
-  }
-
-  resumeLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      bumpCounter('nselgezawy-portfolio', 'resume-downloads').then(count => {
-        if (typeof count === 'number') {
-          console.log(`Resume downloaded ${count} time(s).`);
-        }
-      });
-    });
-  });
-
-  /* ---------- Visitor Counter ---------- */
-  const visitorCounterEl = document.getElementById('visitor-counter');
-
-  if (visitorCounterEl) {
-    bumpCounter('nselgezawy-portfolio', 'visits').then(count => {
-      visitorCounterEl.textContent = (typeof count === 'number' ? count : '—').toLocaleString();
-    });
-  }
 
   /* ---------- Back to Top ---------- */
   const backToTop = document.getElementById('back-to-top');
@@ -407,18 +400,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (backToTop) {
     backToTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
     });
   }
 
   /* ---------- Hero Parallax ---------- */
   const hero = document.querySelector('#home');
   window.addEventListener('scroll', () => {
-    if (!hero) return;
+    if (!hero || reducedMotion) return;
     const scrolled = window.pageYOffset;
     if (scrolled < window.innerHeight) {
       hero.style.backgroundPositionY = `${scrolled * 0.4}px`;
     }
-  });
+  }, { passive: true });
 
 });

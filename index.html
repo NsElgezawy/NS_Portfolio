@@ -23,14 +23,27 @@
 <meta name="twitter:description" content="NLP & Computer Vision Engineer building explainable, real-world AI systems.">
 <meta name="twitter:image" content="https://nselgezawy.github.io/NS_Portfolio/assets/profile.png">
 
-<link rel="icon" href="assets/profile.png" type="image/png">
+<link rel="icon" href="assets/optimized/favicon-64.png" type="image/png" sizes="64x64">
+<meta name="theme-color" content="#0F172A">
+<meta property="og:site_name" content="Anas Mohamed El-Gezawy — Portfolio">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Anas Mohamed El-Gezawy","url":"https://nselgezawy.github.io/NS_Portfolio/","image":"https://nselgezawy.github.io/NS_Portfolio/assets/profile.png","jobTitle":"AI Engineer","email":"mailto:nselgezawy@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Alexandria","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Menoufia University"},"sameAs":["https://github.com/NsElgezawy","https://www.linkedin.com/in/nselgezawy","https://www.kaggle.com/anasmelgezawy","https://huggingface.co/nselgezawy"]}
+</script>
+<script>
+/* Apply saved theme/mode before first paint to avoid a flash of the wrong theme */
+(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');var m=localStorage.getItem('specialMode');if(m==='creative')document.documentElement.classList.add('minecraft-mode');else if(m==='research')document.documentElement.classList.add('research-mode');}catch(e){}})();
+</script>
 
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to content</a>
 
 <!-- Theme Transition Overlay (Creative Mode fade) -->
 <div id="theme-transition-overlay"></div>
@@ -74,17 +87,17 @@
 </div>
 <div class="flex items-center space-x-2">
 <a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link hidden lg:inline-flex btn-primary !py-2 !px-4 text-sm">
-<i class="fas fa-download mr-2"></i> Resume
+<i class="fas fa-download mr-2" aria-hidden="true"></i> Resume
 </a>
-<button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors" aria-label="Toggle theme">
-<i class="fas fa-moon dark:hidden"></i>
-<i class="fas fa-sun hidden dark:block"></i>
+<button id="theme-toggle" class="w-11 h-11 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors" aria-label="Toggle theme">
+<i class="fas fa-moon dark:hidden" aria-hidden="true"></i>
+<i class="fas fa-sun hidden dark:block" aria-hidden="true"></i>
 </button>
 <div class="relative" id="mode-switcher">
-<button id="mode-menu-btn" class="h-9 px-2.5 lg:px-3 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors" aria-haspopup="true" aria-expanded="false" title="Switch portfolio mode">
+<button id="mode-menu-btn" class="h-11 min-w-11 px-2.5 lg:px-3 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors" aria-haspopup="true" aria-expanded="false" title="Switch portfolio mode">
 <span id="mode-menu-icon" aria-hidden="true">&#127917;</span>
 <span id="mode-menu-label" class="mode-label ml-2 whitespace-nowrap">Modes</span>
-<i class="fas fa-chevron-down ml-2 text-[0.6rem] opacity-70"></i>
+<i class="fas fa-chevron-down ml-2 text-[0.6rem] opacity-70" aria-hidden="true"></i>
 </button>
 <div id="mode-menu-dropdown" role="menu" aria-label="Portfolio modes">
 <button type="button" class="mode-option" data-mode="none" role="menuitem">
@@ -113,8 +126,8 @@
 </button>
 </div>
 </div>
-<button id="mobile-menu-btn" class="md:hidden w-9 h-9 rounded-lg flex items-center justify-center border border-[var(--border)]" aria-label="Toggle menu">
-<i class="fas fa-bars"></i>
+<button id="mobile-menu-btn" class="md:hidden w-11 h-11 rounded-lg flex items-center justify-center border border-[var(--border)]" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+<i class="fas fa-bars" aria-hidden="true"></i>
 </button>
 </div>
 </div>
@@ -129,13 +142,14 @@
 <a href="#certifications" class="text-muted hover:text-[var(--primary)] transition-colors">Certifications</a>
 <a href="#contact" class="text-muted hover:text-[var(--primary)] transition-colors">Contact</a>
 <a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link lg:hidden btn-primary text-sm justify-center">
-<i class="fas fa-download mr-2"></i> Download Resume
+<i class="fas fa-download mr-2" aria-hidden="true"></i> Download Resume
 </a>
 </div>
 </div>
 </div>
 </nav>
 
+<main id="main">
 <!-- Hero Section -->
 <section id="home" class="min-h-screen gradient-bg grid-overlay flex items-center justify-center relative overflow-hidden">
 <div class="glow-orb w-72 h-72 bg-[var(--accent)] top-10 left-10"></div>
@@ -159,39 +173,39 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 </p>
 <div class="flex flex-col sm:flex-row gap-4 justify-center mb-14">
 <a href="#projects" class="btn-primary">
-<i class="fas fa-diagram-project mr-2"></i> View Projects
+<i class="fas fa-diagram-project mr-2" aria-hidden="true"></i> View Projects
 </a>
 <a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link btn-outline">
-<i class="fas fa-download mr-2"></i> Download Resume
+<i class="fas fa-download mr-2" aria-hidden="true"></i> Download Resume
 </a>
 <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="btn-outline">
-<i class="fab fa-github mr-2"></i> View GitHub Profile
+<i class="fab fa-github mr-2" aria-hidden="true"></i> View GitHub Profile
 </a>
 </div>
 
 <!-- Quick Stats -->
 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto glass rounded-2xl py-6 px-4">
 <div>
-<div class="stat-number text-3xl md:text-4xl font-bold" data-count="20" data-suffix="+">0</div>
+<div class="stat-number text-3xl md:text-4xl font-bold" data-count="20" data-suffix="+">20+</div>
 <p class="text-sm text-blue-100 mt-1"><span class="label-normal">AI Projects</span><span class="label-mc">Completed Quests</span></p>
 </div>
 <div>
-<div class="stat-number text-3xl md:text-4xl font-bold" data-count="3" data-suffix="+">0</div>
+<div class="stat-number text-3xl md:text-4xl font-bold" data-count="3" data-suffix="+">3+</div>
 <p class="text-sm text-blue-100 mt-1"><span class="label-normal">Internships</span><span class="label-mc">Guilds Joined</span></p>
 </div>
 <div>
-<div class="stat-number text-3xl md:text-4xl font-bold" data-count="10" data-suffix="+">0</div>
+<div class="stat-number text-3xl md:text-4xl font-bold" data-count="10" data-suffix="+">10+</div>
 <p class="text-sm text-blue-100 mt-1"><span class="label-normal">Certifications</span><span class="label-mc">Achievements</span></p>
 </div>
 <div>
-<div class="stat-number text-3xl md:text-4xl font-bold" data-count="2" data-suffix="+">0</div>
+<div class="stat-number text-3xl md:text-4xl font-bold" data-count="2" data-suffix="+">2+</div>
 <p class="text-sm text-blue-100 mt-1"><span class="label-normal">Years Learning AI</span><span class="label-mc">Years Exploring AI</span></p>
 </div>
 </div>
 </div>
 </div>
 <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-<i class="fas fa-chevron-down text-white text-2xl"></i>
+<i class="fas fa-chevron-down text-white text-2xl" aria-hidden="true"></i>
 </div>
 </section>
 
@@ -208,7 +222,7 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 <div class="fade-in">
 <div class="w-72 h-72 md:w-80 md:h-80 mx-auto relative">
 <div class="absolute -inset-3 rounded-full bg-gradient-to-br from-[var(--primary)] to-[var(--accent)] opacity-20 blur-2xl"></div>
-<img src="assets/profile.png" alt="Anas Mohamed El-Gezawy"
+<img src="assets/optimized/profile.webp" alt="Anas Mohamed El-Gezawy" width="560" height="603" fetchpriority="high" decoding="async"
 class="relative rounded-full object-cover w-full h-full shadow-lg border-4" style="border-color: var(--surface);">
 </div>
 </div>
@@ -239,17 +253,17 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="card p-4">
-<i class="fas fa-location-dot text-[var(--primary)] mb-1"></i>
+<i class="fas fa-location-dot text-[var(--primary)] mb-1" aria-hidden="true"></i>
 <p class="text-sm font-semibold">Location</p>
 <p class="text-sm text-muted">Alexandria, Egypt</p>
 </div>
 <div class="card p-4">
-<i class="fas fa-graduation-cap text-[var(--primary)] mb-1"></i>
+<i class="fas fa-graduation-cap text-[var(--primary)] mb-1" aria-hidden="true"></i>
 <p class="text-sm font-semibold">University</p>
 <p class="text-sm text-muted">Menoufia University</p>
 </div>
 <div class="card p-4">
-<i class="fas fa-calendar text-[var(--primary)] mb-1"></i>
+<i class="fas fa-calendar text-[var(--primary)] mb-1" aria-hidden="true"></i>
 <p class="text-sm font-semibold">Graduation</p>
 <p class="text-sm text-muted">Expected Jul 2027</p>
 </div>
@@ -271,7 +285,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <div class="card card-hover p-8 fade-in">
 <div class="flex flex-col sm:flex-row sm:items-center mb-6">
 <div class="w-16 h-16 rounded-full flex items-center justify-center mr-0 sm:mr-6 mb-4 sm:mb-0" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
-<i class="fas fa-graduation-cap text-white text-2xl"></i>
+<i class="fas fa-graduation-cap text-white text-2xl" aria-hidden="true"></i>
 </div>
 <div>
 <h3 class="text-2xl font-bold font-display">Bachelor of Artificial Intelligence</h3>
@@ -344,76 +358,76 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 
 <div class="card card-hover p-6 fade-in">
 <div class="text-center mb-4">
-<i class="fas fa-code text-4xl skill-icon"></i>
+<i class="fas fa-code text-4xl skill-icon" aria-hidden="true"></i>
 <h3 class="text-xl font-bold mt-2">Programming Languages</h3>
 </div>
 <ul class="space-y-2 text-sm">
-<li class="flex items-center"><i class="fab fa-python text-[var(--primary)] mr-2"></i> Python</li>
-<li class="flex items-center"><i class="fas fa-code text-[var(--primary)] mr-2"></i> C++</li>
-<li class="flex items-center"><i class="fas fa-database text-[var(--primary)] mr-2"></i> SQL</li>
-<li class="flex items-center"><i class="fas fa-diagram-project text-[var(--primary)] mr-2"></i> Prolog</li>
+<li class="flex items-center"><i class="fab fa-python text-[var(--primary)] mr-2" aria-hidden="true"></i> Python</li>
+<li class="flex items-center"><i class="fas fa-code text-[var(--primary)] mr-2" aria-hidden="true"></i> C++</li>
+<li class="flex items-center"><i class="fas fa-database text-[var(--primary)] mr-2" aria-hidden="true"></i> SQL</li>
+<li class="flex items-center"><i class="fas fa-diagram-project text-[var(--primary)] mr-2" aria-hidden="true"></i> Prolog</li>
 </ul>
 </div>
 
 <div class="card card-hover p-6 fade-in">
 <div class="text-center mb-4">
-<i class="fas fa-chart-bar text-4xl skill-icon"></i>
+<i class="fas fa-chart-bar text-4xl skill-icon" aria-hidden="true"></i>
 <h3 class="text-xl font-bold mt-2">Data Analysis</h3>
 </div>
 <ul class="space-y-2 text-sm">
-<li class="flex items-center"><i class="fas fa-chart-line text-[var(--primary)] mr-2"></i> NumPy</li>
-<li class="flex items-center"><i class="fas fa-table text-[var(--primary)] mr-2"></i> Pandas</li>
-<li class="flex items-center"><i class="fas fa-chart-pie text-[var(--primary)] mr-2"></i> Matplotlib</li>
-<li class="flex items-center"><i class="fas fa-chart-area text-[var(--primary)] mr-2"></i> Seaborn</li>
+<li class="flex items-center"><i class="fas fa-chart-line text-[var(--primary)] mr-2" aria-hidden="true"></i> NumPy</li>
+<li class="flex items-center"><i class="fas fa-table text-[var(--primary)] mr-2" aria-hidden="true"></i> Pandas</li>
+<li class="flex items-center"><i class="fas fa-chart-pie text-[var(--primary)] mr-2" aria-hidden="true"></i> Matplotlib</li>
+<li class="flex items-center"><i class="fas fa-chart-area text-[var(--primary)] mr-2" aria-hidden="true"></i> Seaborn</li>
 </ul>
 </div>
 
 <div class="card card-hover p-6 fade-in">
 <div class="text-center mb-4">
-<i class="fas fa-brain text-4xl skill-icon"></i>
+<i class="fas fa-brain text-4xl skill-icon" aria-hidden="true"></i>
 <h3 class="text-xl font-bold mt-2">Machine Learning</h3>
 </div>
 <ul class="space-y-2 text-sm">
-<li class="flex items-center"><i class="fas fa-cogs text-[var(--primary)] mr-2"></i> Scikit-learn</li>
-<li class="flex items-center"><i class="fas fa-robot text-[var(--primary)] mr-2"></i> Model Training &amp; Evaluation</li>
-<li class="flex items-center"><i class="fas fa-wrench text-[var(--primary)] mr-2"></i> Feature Engineering</li>
+<li class="flex items-center"><i class="fas fa-cogs text-[var(--primary)] mr-2" aria-hidden="true"></i> Scikit-learn</li>
+<li class="flex items-center"><i class="fas fa-robot text-[var(--primary)] mr-2" aria-hidden="true"></i> Model Training &amp; Evaluation</li>
+<li class="flex items-center"><i class="fas fa-wrench text-[var(--primary)] mr-2" aria-hidden="true"></i> Feature Engineering</li>
 </ul>
 </div>
 
 <div class="card card-hover p-6 fade-in">
 <div class="text-center mb-4">
-<i class="fas fa-network-wired text-4xl skill-icon"></i>
+<i class="fas fa-network-wired text-4xl skill-icon" aria-hidden="true"></i>
 <h3 class="text-xl font-bold mt-2">Deep Learning</h3>
 </div>
 <ul class="space-y-2 text-sm">
-<li class="flex items-center"><i class="fas fa-fire text-[var(--primary)] mr-2"></i> TensorFlow</li>
-<li class="flex items-center"><i class="fas fa-layer-group text-[var(--primary)] mr-2"></i> Keras</li>
-<li class="flex items-center"><i class="fas fa-bolt text-[var(--primary)] mr-2"></i> PyTorch</li>
+<li class="flex items-center"><i class="fas fa-fire text-[var(--primary)] mr-2" aria-hidden="true"></i> TensorFlow</li>
+<li class="flex items-center"><i class="fas fa-layer-group text-[var(--primary)] mr-2" aria-hidden="true"></i> Keras</li>
+<li class="flex items-center"><i class="fas fa-bolt text-[var(--primary)] mr-2" aria-hidden="true"></i> PyTorch</li>
 </ul>
 </div>
 
 <div class="card card-hover p-6 fade-in">
 <div class="text-center mb-4">
-<i class="fas fa-eye text-4xl skill-icon"></i>
+<i class="fas fa-eye text-4xl skill-icon" aria-hidden="true"></i>
 <h3 class="text-xl font-bold mt-2">NLP &amp; Computer Vision</h3>
 </div>
 <ul class="space-y-2 text-sm">
-<li class="flex items-center"><i class="fas fa-camera text-[var(--primary)] mr-2"></i> OpenCV &amp; YOLO</li>
-<li class="flex items-center"><i class="fas fa-language text-[var(--primary)] mr-2"></i> NLTK &amp; Hugging Face Transformers</li>
-<li class="flex items-center"><i class="fas fa-image text-[var(--primary)] mr-2"></i> Image &amp; Signal Processing</li>
+<li class="flex items-center"><i class="fas fa-camera text-[var(--primary)] mr-2" aria-hidden="true"></i> OpenCV &amp; YOLO</li>
+<li class="flex items-center"><i class="fas fa-language text-[var(--primary)] mr-2" aria-hidden="true"></i> NLTK &amp; Hugging Face Transformers</li>
+<li class="flex items-center"><i class="fas fa-image text-[var(--primary)] mr-2" aria-hidden="true"></i> Image &amp; Signal Processing</li>
 </ul>
 </div>
 
 <div class="card card-hover p-6 fade-in">
 <div class="text-center mb-4">
-<i class="fas fa-comments text-4xl skill-icon"></i>
+<i class="fas fa-comments text-4xl skill-icon" aria-hidden="true"></i>
 <h3 class="text-xl font-bold mt-2">Tools &amp; Soft Skills</h3>
 </div>
 <ul class="space-y-2 text-sm">
-<li class="flex items-center"><i class="fab fa-git-alt text-[var(--primary)] mr-2"></i> Git &amp; GitHub</li>
-<li class="flex items-center"><i class="fas fa-server text-[var(--primary)] mr-2"></i> Flask, FastAPI, Streamlit</li>
-<li class="flex items-center"><i class="fab fa-microsoft text-[var(--primary)] mr-2"></i> Microsoft Azure</li>
-<li class="flex items-center"><i class="fas fa-users text-[var(--primary)] mr-2"></i> Leadership &amp; Teamwork</li>
+<li class="flex items-center"><i class="fab fa-git-alt text-[var(--primary)] mr-2" aria-hidden="true"></i> Git &amp; GitHub</li>
+<li class="flex items-center"><i class="fas fa-server text-[var(--primary)] mr-2" aria-hidden="true"></i> Flask, FastAPI, Streamlit</li>
+<li class="flex items-center"><i class="fab fa-microsoft text-[var(--primary)] mr-2" aria-hidden="true"></i> Microsoft Azure</li>
+<li class="flex items-center"><i class="fas fa-users text-[var(--primary)] mr-2" aria-hidden="true"></i> Leadership &amp; Teamwork</li>
 </ul>
 </div>
 
@@ -440,7 +454,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="text-sm text-muted font-mono">May 2025 &ndash; Nov 2025</span>
 </div>
 <p class="text-lg font-semibold mb-1">Digital Egypt Pioneers Initiative (DEPI)</p>
-<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1"></i>Hybrid, Cairo, Egypt</p>
+<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1" aria-hidden="true"></i>Hybrid, Cairo, Egypt</p>
 
 <div class="grid sm:grid-cols-2 gap-4 mb-4">
 <div>
@@ -485,7 +499,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="text-sm text-muted font-mono">Jul 2025 &ndash; Aug 2025</span>
 </div>
 <p class="text-lg font-semibold mb-1">Agricultural Bank of Egypt</p>
-<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1"></i>Damanhour, Egypt</p>
+<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1" aria-hidden="true"></i>Damanhour, Egypt</p>
 
 <div class="grid sm:grid-cols-2 gap-4 mb-4">
 <div>
@@ -529,7 +543,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="text-sm text-muted font-mono">Oct 2024 &ndash; Jan 2025</span>
 </div>
 <p class="text-lg font-semibold mb-1">IEEE Delta</p>
-<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1"></i>Remote</p>
+<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1" aria-hidden="true"></i>Remote</p>
 
 <div class="grid sm:grid-cols-2 gap-4 mb-4">
 <div>
@@ -573,7 +587,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="text-sm text-muted font-mono">2024 &ndash; Present</span>
 </div>
 <p class="text-lg font-semibold mb-1">Menofia University</p>
-<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1"></i>Remote</p>
+<p class="text-sm text-muted mb-4"><i class="fas fa-location-dot mr-1" aria-hidden="true"></i>Remote</p>
 
 <div class="grid sm:grid-cols-2 gap-4 mb-4">
 <div>
@@ -624,14 +638,14 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 <div class="grid md:grid-cols-2 gap-6 mb-6">
 <div class="gh-stat-card fade-in">
-<img src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&count_private=true&hide_border=true&title_color=007D9C&icon_color=4F46E5&text_color=5B6770&bg_color=00000000" alt="GitHub stats for NsElgezawy" loading="lazy">
+<img src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&count_private=true&hide_border=true&title_color=007D9C&icon_color=4F46E5&text_color=5B6770&bg_color=00000000" alt="GitHub stats for NsElgezawy" loading="lazy" decoding="async">
 </div>
 <div class="gh-stat-card fade-in">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true&title_color=007D9C&text_color=5B6770&bg_color=00000000" alt="Most used languages for NsElgezawy" loading="lazy">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true&title_color=007D9C&text_color=5B6770&bg_color=00000000" alt="Most used languages for NsElgezawy" loading="lazy" decoding="async">
 </div>
 </div>
 <div class="gh-stat-card fade-in">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NsElgezawy&hide_border=true&background=00000000&ring=007D9C&fire=4F46E5&currStreakLabel=007D9C" alt="GitHub streak stats for NsElgezawy" loading="lazy">
+<img src="https://streak-stats.demolab.com/?user=NsElgezawy&hide_border=true&background=00000000&ring=007D9C&fire=4F46E5&currStreakLabel=007D9C" alt="GitHub streak stats for NsElgezawy" loading="lazy" decoding="async">
 </div>
 </div>
 </section>
@@ -648,15 +662,16 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <!-- Search + Filter -->
 <div class="flex flex-col md:flex-row gap-4 justify-between items-center mb-10 fade-in">
 <div class="relative w-full md:w-80">
-<i class="fas fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-muted"></i>
-<input id="project-search" type="text" placeholder="Search projects..." class="w-full pl-10 pr-4 py-2 rounded-full border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
+<i class="fas fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-muted" aria-hidden="true"></i>
+<label class="sr-only" for="project-search">Search projects</label>
+<input id="project-search" type="search" placeholder="Search projects..." autocomplete="off" class="w-full pl-10 pr-4 py-2 rounded-full border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
 </div>
 <div class="flex flex-wrap gap-2 justify-center">
-<button class="filter-btn active btn-ghost" data-filter="all">All</button>
-<button class="filter-btn btn-ghost" data-filter="nlp">NLP</button>
-<button class="filter-btn btn-ghost" data-filter="cv">Computer Vision</button>
-<button class="filter-btn btn-ghost" data-filter="rl">Reinforcement Learning</button>
-<button class="filter-btn btn-ghost" data-filter="ml">ML Pipelines</button>
+<button class="filter-btn active btn-ghost" data-filter="all" aria-pressed="true">All</button>
+<button class="filter-btn btn-ghost" data-filter="nlp" aria-pressed="false">NLP</button>
+<button class="filter-btn btn-ghost" data-filter="cv" aria-pressed="false">Computer Vision</button>
+<button class="filter-btn btn-ghost" data-filter="rl" aria-pressed="false">Reinforcement Learning</button>
+<button class="filter-btn btn-ghost" data-filter="ml" aria-pressed="false">ML Pipelines</button>
 </div>
 </div>
 
@@ -664,11 +679,11 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 
 <!-- Land Type Classification -->
 <div class="project-card fade-in" data-category="cv,ml">
-<div class="video-thumb" data-youtube-id="TJZ4OyyqDVA">
-<img src="assets/Thumbnails/Land%20Type%20Classification%20%28Sentinel-2%29%20thumbnail.png" alt="Land Type Classification Sentinel-2 demo thumbnail" loading="lazy">
+<div class="video-thumb" data-youtube-id="TJZ4OyyqDVA" role="button" tabindex="0" aria-label="Play project demo video">
+<img src="assets/optimized/land-type-classification.webp" alt="Land Type Classification Sentinel-2 demo thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5"></i></span>
-<span class="video-badge"><i class="fab fa-youtube"></i> Watch Demo</span>
+<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
+<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">Land Type Classification (Sentinel-2)</h3>
@@ -680,19 +695,18 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">Remote Sensing</span><span class="tag-pill">Deep Learning</span><span class="tag-pill">Computer Vision</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/Land-Type-Classification-Sentinel-2" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
-<a href="https://youtu.be/TJZ4OyyqDVA" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2"></i>Watch on YouTube</a>
+<a href="https://youtu.be/TJZ4OyyqDVA" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
 </div>
 </div>
 </div>
 
 <!-- AI Vision Pipeline -->
 <div class="project-card fade-in" data-category="cv,nlp,ml">
-<div class="video-thumb" data-youtube-id="8WcWmKlBSo4">
-<img src="assets/Thumbnails/AI-Vision-Pipeline%20thumbnail.png" alt="AI Vision Pipeline demo thumbnail" loading="lazy">
+<div class="video-thumb" data-youtube-id="8WcWmKlBSo4" role="button" tabindex="0" aria-label="Play project demo video">
+<img src="assets/optimized/ai-vision-pipeline.webp" alt="AI Vision Pipeline demo thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5"></i></span>
-<span class="video-badge"><i class="fab fa-youtube"></i> Watch Demo</span>
+<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
+<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">AI-Vision-Pipeline</h3>
@@ -704,19 +718,19 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">Computer Vision</span><span class="tag-pill">Gradio</span><span class="tag-pill">Azure</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/AI-Vision-Pipeline" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
-<a href="https://youtu.be/8WcWmKlBSo4" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2"></i>Watch on YouTube</a>
+<a href="https://github.com/NsElgezawy/AI-Vision-Pipeline" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
+<a href="https://youtu.be/8WcWmKlBSo4" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
 </div>
 </div>
 </div>
 
 <!-- Hand Gesture Control -->
 <div class="project-card fade-in" data-category="cv">
-<div class="video-thumb" data-youtube-id="BtfRSgybSLs">
-<img src="assets/Thumbnails/Hand%20Gesture%20System%20Control%20thumbnail.png" alt="Hand Gesture System Control demo thumbnail" loading="lazy">
+<div class="video-thumb" data-youtube-id="BtfRSgybSLs" role="button" tabindex="0" aria-label="Play project demo video">
+<img src="assets/optimized/hand-gesture-control.webp" alt="Hand Gesture System Control demo thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5"></i></span>
-<span class="video-badge"><i class="fab fa-youtube"></i> Watch Demo</span>
+<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
+<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">Hand Gesture System Control</h3>
@@ -728,19 +742,19 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">MediaPipe</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/system_control_using_hand_gesture_detection" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
-<a href="https://youtu.be/BtfRSgybSLs" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2"></i>Watch on YouTube</a>
+<a href="https://github.com/NsElgezawy/system_control_using_hand_gesture_detection" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
+<a href="https://youtu.be/BtfRSgybSLs" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
 </div>
 </div>
 </div>
 
 <!-- AI News Intelligence -->
 <div class="project-card fade-in" data-category="nlp,ml">
-<div class="video-thumb" data-youtube-id="DdLCFc6UpP0">
-<img src="assets/Thumbnails/AI%20News%20Intelligence%20System%20thumbnail.jpg" alt="AI News Intelligence System demo thumbnail" loading="lazy">
+<div class="video-thumb" data-youtube-id="DdLCFc6UpP0" role="button" tabindex="0" aria-label="Play project demo video">
+<img src="assets/optimized/ai-news-intelligence.webp" alt="AI News Intelligence System demo thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5"></i></span>
-<span class="video-badge"><i class="fab fa-youtube"></i> Watch Demo</span>
+<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
+<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">AI News Intelligence System</h3>
@@ -752,19 +766,19 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">NLP</span><span class="tag-pill">Transformers</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
-<a href="https://youtu.be/DdLCFc6UpP0" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2"></i>Watch on YouTube</a>
+<a href="https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
+<a href="https://youtu.be/DdLCFc6UpP0" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
 </div>
 </div>
 </div>
 
 <!-- GoalNet-RL -->
 <div class="project-card fade-in" data-category="rl">
-<div class="video-thumb" data-youtube-id="zNyJIAc7bDc">
-<img src="assets/Thumbnails/GoalNet-RL%20Multi-Agent%20Football%20RL%20thumbnail.jpg" alt="GoalNet-RL Multi-Agent Football RL demo thumbnail" loading="lazy">
+<div class="video-thumb" data-youtube-id="zNyJIAc7bDc" role="button" tabindex="0" aria-label="Play project demo video">
+<img src="assets/optimized/goalnet-rl.webp" alt="GoalNet-RL Multi-Agent Football RL demo thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5"></i></span>
-<span class="video-badge"><i class="fab fa-youtube"></i> Watch Demo</span>
+<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
+<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">GoalNet-RL: Multi-Agent Football RL</h3>
@@ -776,8 +790,8 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Deep Q-Networks</span><span class="tag-pill">Multi-Agent</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/GoalNet-RL" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
-<a href="https://youtu.be/zNyJIAc7bDc" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2"></i>Watch on YouTube</a>
+<a href="https://github.com/NsElgezawy/GoalNet-RL" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
+<a href="https://youtu.be/zNyJIAc7bDc" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
 </div>
 </div>
 </div>
@@ -785,7 +799,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <!-- Explainable Credibility & Contradiction Detection (graduation project, in progress) -->
 <div class="project-card fade-in" data-category="nlp">
 <div class="thumb-only">
-<img src="assets/Thumbnails/Explainable%20Credibility%20%26%20Contradiction%20Detection%20thumbnail.png" alt="Explainable Credibility and Contradiction Detection thumbnail" loading="lazy">
+<img src="assets/optimized/credibility-detection.webp" alt="Explainable Credibility and Contradiction Detection thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
 </div>
 <div class="p-6">
@@ -798,7 +812,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">GNN</span><span class="tag-pill">XAI</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/CredibilityGraphAI" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+<a href="https://github.com/NsElgezawy/CredibilityGraphAI" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -806,7 +820,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <!-- Deep Clustering -->
 <div class="project-card fade-in" data-category="ml">
 <div class="thumb-only">
-<img src="assets/Thumbnails/Deep%20Clustering%20%28DEC%20%20IDEC%29%20thumbnail.png" alt="Deep Clustering DEC IDEC thumbnail" loading="lazy">
+<img src="assets/optimized/deep-clustering.webp" alt="Deep Clustering DEC IDEC thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
 </div>
 <div class="p-6">
@@ -817,7 +831,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Autoencoders</span><span class="tag-pill">Unsupervised Learning</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>GitHub Profile</a>
+<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
 </div>
 </div>
 </div>
@@ -825,7 +839,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <!-- VizionaryML -->
 <div class="project-card fade-in" data-category="ml">
 <div class="thumb-only">
-<img src="assets/Thumbnails/VizionaryML%20thumbnail.png" alt="VizionaryML thumbnail" loading="lazy">
+<img src="assets/optimized/vizionaryml.webp" alt="VizionaryML thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
 </div>
 <div class="p-6">
@@ -836,7 +850,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">ML Pipeline</span><span class="tag-pill">Automation</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>GitHub Profile</a>
+<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
 </div>
 </div>
 </div>
@@ -844,7 +858,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <!-- Digital Image Processing Suite -->
 <div class="project-card fade-in" data-category="cv">
 <div class="thumb-only">
-<img src="assets/Thumbnails/Digital%20Image%20Processing%20Suite%20thumbnail.png" alt="Digital Image Processing Suite thumbnail" loading="lazy">
+<img src="assets/optimized/image-processing-suite.webp" alt="Digital Image Processing Suite thumbnail" loading="lazy" decoding="async">
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
 </div>
 <div class="p-6">
@@ -855,7 +869,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">OpenCV</span><span class="tag-pill">Image Enhancement</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>GitHub Profile</a>
+<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
 </div>
 </div>
 </div>
@@ -873,7 +887,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">RAG</span><span class="tag-pill">FAISS</span><span class="tag-pill">Multi-Agent</span><span class="tag-pill">NLP</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+<a href="https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -891,7 +905,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">Arabic NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">Data Pipeline</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/Arabic-ClaimGraph" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+<a href="https://github.com/NsElgezawy/Arabic-ClaimGraph" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -909,7 +923,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Computer Vision</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/PCB-Defect-Detection-CV" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+<a href="https://github.com/NsElgezawy/PCB-Defect-Detection-CV" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -927,7 +941,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">PySide6</span><span class="tag-pill">Qt 6</span><span class="tag-pill">Desktop App</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/CreativeBoard" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+<a href="https://github.com/NsElgezawy/CreativeBoard" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -945,7 +959,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Flask</span><span class="tag-pill">Grad-CAM</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/MultiModel-LungCancerDetection-API" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+<a href="https://github.com/NsElgezawy/MultiModel-LungCancerDetection-API" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -963,14 +977,14 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">Embedded</span><span class="tag-pill">BLE</span><span class="tag-pill">IMU</span><span class="tag-pill">Hardware</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>GitHub Profile</a>
+<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
 </div>
 </div>
 </div>
 
 </div>
 
-<p id="no-results" class="text-center text-muted mt-10 hidden">No projects match your search.</p>
+<p id="no-results" class="text-center text-muted mt-10 hidden" role="status">No projects match your search.</p>
 </div>
 </section>
 
@@ -985,27 +999,27 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 
 <div class="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto mb-16">
 <div class="flex items-start card p-4 fade-in">
-<i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
+<i class="fas fa-circle-check text-green-500 mt-1 mr-3" aria-hidden="true"></i>
 <span>Completed the DEPI Microsoft Machine Learning Engineer Track</span>
 </div>
 <div class="flex items-start card p-4 fade-in">
-<i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
+<i class="fas fa-circle-check text-green-500 mt-1 mr-3" aria-hidden="true"></i>
 <span>AI Intern at IEEE Delta, achieving up to 95% model accuracy</span>
 </div>
 <div class="flex items-start card p-4 fade-in">
-<i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
+<i class="fas fa-circle-check text-green-500 mt-1 mr-3" aria-hidden="true"></i>
 <span>Summer Internship at Agricultural Bank of Egypt</span>
 </div>
 <div class="flex items-start card p-4 fade-in">
-<i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
+<i class="fas fa-circle-check text-green-500 mt-1 mr-3" aria-hidden="true"></i>
 <span>Built 20+ AI &amp; Data Science projects across NLP, CV, and RL</span>
 </div>
 <div class="flex items-start card p-4 fade-in">
-<i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
+<i class="fas fa-circle-check text-green-500 mt-1 mr-3" aria-hidden="true"></i>
 <span>Recognized as Top Team Leader in the DEPI Leadership Program</span>
 </div>
 <div class="flex items-start card p-4 fade-in">
-<i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
+<i class="fas fa-circle-check text-green-500 mt-1 mr-3" aria-hidden="true"></i>
 <span>Earned multiple AI &amp; Machine Learning certifications</span>
 </div>
 </div>
@@ -1014,12 +1028,12 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <div class="max-w-4xl mx-auto card p-8 fade-in" style="background: linear-gradient(135deg, rgba(var(--primary-rgb),0.06), rgba(var(--accent-rgb),0.06));">
 <h3 class="text-xl font-bold mb-4 text-center font-display">Quick Highlights</h3>
 <div class="grid sm:grid-cols-2 gap-3 text-sm">
-<div class="flex items-center"><i class="fas fa-diagram-project text-[var(--primary)] mr-2"></i>20+ AI Projects Completed</div>
-<div class="flex items-center"><i class="fas fa-briefcase text-[var(--primary)] mr-2"></i>3+ Professional Internships</div>
-<div class="flex items-center"><i class="fas fa-certificate text-[var(--primary)] mr-2"></i>10+ Technical Certifications</div>
-<div class="flex items-center"><i class="fas fa-graduation-cap text-[var(--primary)] mr-2"></i>AI Student at Menoufia University</div>
-<div class="flex items-center"><i class="fas fa-brain text-[var(--primary)] mr-2"></i>Focused on ML, NLP, and Computer Vision</div>
-<div class="flex items-center"><i class="fas fa-handshake text-[var(--primary)] mr-2"></i>Open to Internships and Junior AI Roles</div>
+<div class="flex items-center"><i class="fas fa-diagram-project text-[var(--primary)] mr-2" aria-hidden="true"></i>20+ AI Projects Completed</div>
+<div class="flex items-center"><i class="fas fa-briefcase text-[var(--primary)] mr-2" aria-hidden="true"></i>3+ Professional Internships</div>
+<div class="flex items-center"><i class="fas fa-certificate text-[var(--primary)] mr-2" aria-hidden="true"></i>10+ Technical Certifications</div>
+<div class="flex items-center"><i class="fas fa-graduation-cap text-[var(--primary)] mr-2" aria-hidden="true"></i>AI Student at Menoufia University</div>
+<div class="flex items-center"><i class="fas fa-brain text-[var(--primary)] mr-2" aria-hidden="true"></i>Focused on ML, NLP, and Computer Vision</div>
+<div class="flex items-center"><i class="fas fa-handshake text-[var(--primary)] mr-2" aria-hidden="true"></i>Open to Internships and Junior AI Roles</div>
 </div>
 </div>
 
@@ -1037,7 +1051,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <div class="grid md:grid-cols-2 gap-6">
 
 <div class="card card-hover p-6 fade-in flex items-start">
-<i class="fas fa-certificate text-3xl text-[var(--primary)] mr-4 mt-1"></i>
+<i class="fas fa-certificate text-3xl text-[var(--primary)] mr-4 mt-1" aria-hidden="true"></i>
 <div>
 <h3 class="font-bold mb-1">DEPI AI &amp; Machine Learning Engineer Program</h3>
 <p class="text-sm text-muted">Issuer: Digital Egypt Pioneers Initiative (Microsoft Track)</p>
@@ -1046,7 +1060,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 
 <div class="card card-hover p-6 fade-in flex items-start">
-<i class="fas fa-award text-3xl text-[var(--primary)] mr-4 mt-1"></i>
+<i class="fas fa-award text-3xl text-[var(--primary)] mr-4 mt-1" aria-hidden="true"></i>
 <div>
 <h3 class="font-bold mb-1">DEPI Leadership Certificate</h3>
 <p class="text-sm text-muted">Issuer: Digital Egypt Pioneers Initiative</p>
@@ -1055,7 +1069,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 
 <div class="card card-hover p-6 fade-in flex items-start">
-<i class="fas fa-medal text-3xl text-[var(--primary)] mr-4 mt-1"></i>
+<i class="fas fa-medal text-3xl text-[var(--primary)] mr-4 mt-1" aria-hidden="true"></i>
 <div>
 <h3 class="font-bold mb-1">Summer Internship Certificate</h3>
 <p class="text-sm text-muted">Issuer: Agricultural Bank of Egypt</p>
@@ -1064,7 +1078,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 
 <div class="card card-hover p-6 fade-in flex items-start">
-<i class="fas fa-microchip text-3xl text-[var(--primary)] mr-4 mt-1"></i>
+<i class="fas fa-microchip text-3xl text-[var(--primary)] mr-4 mt-1" aria-hidden="true"></i>
 <div>
 <h3 class="font-bold mb-1">AI Internship Certificate</h3>
 <p class="text-sm text-muted">Issuer: IEEE Delta</p>
@@ -1087,25 +1101,25 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 
 <div class="gh-stat-card mb-10 fade-in">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NsElgezawy&theme=minimal&hide_border=true&bg_color=00000000&color=007D9C&line=4F46E5&point=007D9C" alt="GitHub contribution activity graph for NsElgezawy" loading="lazy">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NsElgezawy&theme=minimal&hide_border=true&bg_color=00000000&color=007D9C&line=4F46E5&point=007D9C" alt="GitHub contribution activity graph for NsElgezawy" loading="lazy" decoding="async">
 </div>
 
 <div class="grid md:grid-cols-2 gap-8">
 <div class="fade-in card p-6">
 <h3 class="text-xl font-bold mb-4">Open Source Projects</h3>
 <ul class="space-y-3 text-sm text-muted">
-<li class="flex items-start"><i class="fas fa-code-branch text-[var(--primary)] mr-3 mt-1"></i>Maintains and publishes all major projects publicly on <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="text-[var(--primary)] hover:underline">GitHub</a></li>
-<li class="flex items-start"><i class="fas fa-code-pull-request text-[var(--primary)] mr-3 mt-1"></i>Active contributor to peer and university project repositories</li>
-<li class="flex items-start"><i class="fas fa-star text-[var(--primary)] mr-3 mt-1"></i>Repositories span NLP, Computer Vision, and Reinforcement Learning</li>
+<li class="flex items-start"><i class="fas fa-code-branch text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Maintains and publishes all major projects publicly on <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="text-[var(--primary)] hover:underline">GitHub</a></li>
+<li class="flex items-start"><i class="fas fa-code-pull-request text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Active contributor to peer and university project repositories</li>
+<li class="flex items-start"><i class="fas fa-star text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Repositories span NLP, Computer Vision, and Reinforcement Learning</li>
 </ul>
 </div>
 <div class="fade-in card p-6">
 <h3 class="text-xl font-bold mb-4">Community Involvement</h3>
 <ul class="space-y-3 text-sm text-muted">
-<li class="flex items-start"><i class="fas fa-users text-[var(--accent)] mr-3 mt-1"></i>Vice Head, EduGate Student Activity &mdash; led a 20+ member team (2023&ndash;2025)</li>
-<li class="flex items-start"><i class="fas fa-chalkboard-user text-[var(--accent)] mr-3 mt-1"></i>Programming Instructor (Peer Teaching), Menofia University</li>
-<li class="flex items-start"><i class="fas fa-microphone text-[var(--accent)] mr-3 mt-1"></i>Guest Speaker, Git &amp; GitHub Workshop, NEX Student Activity (2026)</li>
-<li class="flex items-start"><i class="fas fa-people-group text-[var(--accent)] mr-3 mt-1"></i>Team Leader, DEPI Leadership Program</li>
+<li class="flex items-start"><i class="fas fa-users text-[var(--accent)] mr-3 mt-1" aria-hidden="true"></i>Vice Head, EduGate Student Activity &mdash; led a 20+ member team (2023&ndash;2025)</li>
+<li class="flex items-start"><i class="fas fa-chalkboard-user text-[var(--accent)] mr-3 mt-1" aria-hidden="true"></i>Programming Instructor (Peer Teaching), Menofia University</li>
+<li class="flex items-start"><i class="fas fa-microphone text-[var(--accent)] mr-3 mt-1" aria-hidden="true"></i>Guest Speaker, Git &amp; GitHub Workshop, NEX Student Activity (2026)</li>
+<li class="flex items-start"><i class="fas fa-people-group text-[var(--accent)] mr-3 mt-1" aria-hidden="true"></i>Team Leader, DEPI Leadership Program</li>
 </ul>
 </div>
 </div>
@@ -1124,10 +1138,10 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <p class="text-xl mb-8 text-blue-100">Ready to bring your AI and data science projects to life?</p>
 <div class="flex flex-col sm:flex-row gap-4 justify-center">
 <a href="mailto:nselgezawy@gmail.com" class="btn-primary">
-<i class="fas fa-envelope mr-2"></i> Email Me
+<i class="fas fa-envelope mr-2" aria-hidden="true"></i> Email Me
 </a>
 <a href="https://linkedin.com/in/NsElgezawy" target="_blank" rel="noopener" class="btn-outline">
-<i class="fab fa-linkedin mr-2"></i> Connect on LinkedIn
+<i class="fab fa-linkedin mr-2" aria-hidden="true"></i> Connect on LinkedIn
 </a>
 </div>
 </div>
@@ -1135,42 +1149,49 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <!-- Contact Links -->
 <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto fade-in">
 <a href="mailto:nselgezawy@gmail.com" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
-<i class="fas fa-envelope text-2xl mr-4"></i>
+<i class="fas fa-envelope text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">Email</p>
 <p class="font-semibold text-sm break-all">nselgezawy@gmail.com</p>
 </div>
 </a>
 <a href="https://linkedin.com/in/NsElgezawy" target="_blank" rel="noopener" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
-<i class="fab fa-linkedin text-2xl mr-4"></i>
+<i class="fab fa-linkedin text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">LinkedIn</p>
 <p class="font-semibold text-sm">linkedin.com/in/NsElgezawy</p>
 </div>
 </a>
 <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
-<i class="fab fa-github text-2xl mr-4"></i>
+<i class="fab fa-github text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">GitHub</p>
 <p class="font-semibold text-sm">github.com/NsElgezawy</p>
 </div>
 </a>
-<a href="https://kaggle.com/nselgezawy" target="_blank" rel="noopener" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
-<i class="fab fa-kaggle text-2xl mr-4"></i>
+<a href="https://www.kaggle.com/anasmelgezawy" target="_blank" rel="noopener" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
+<i class="fab fa-kaggle text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">Kaggle</p>
-<p class="font-semibold text-sm">kaggle.com/nselgezawy</p>
+<p class="font-semibold text-sm">kaggle.com/anasmelgezawy</p>
+</div>
+</a>
+<a href="https://huggingface.co/nselgezawy" target="_blank" rel="noopener" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
+<i class="fas fa-face-smile text-2xl mr-4" aria-hidden="true"></i>
+<div>
+<p class="text-sm text-blue-100">Hugging Face</p>
+<p class="font-semibold text-sm">huggingface.co/nselgezawy</p>
 </div>
 </a>
 <a href="https://wa.me/201068752980" target="_blank" rel="noopener" class="flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
-<i class="fab fa-whatsapp text-2xl mr-4"></i>
+<i class="fab fa-whatsapp text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">WhatsApp</p>
 <p class="font-semibold text-sm">+20 106 875 2980</p>
 </div>
 </a>
 <a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
-<i class="fas fa-file-arrow-down text-2xl mr-4"></i>
+<i class="fas fa-file-arrow-down text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">Resume</p>
 <p class="font-semibold text-sm">Download PDF</p>
@@ -1181,28 +1202,28 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 </section>
 
+</main>
 <!-- Footer -->
 <footer class="py-10" style="background: var(--surface-2);">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 <p class="text-heading">&copy; 2026 Anas Mohamed El-Gezawy. All rights reserved.</p>
 <p class="mt-2 text-muted">Built with focus on AI, NLP, and Computer Vision</p>
-<p class="mt-4 text-xs text-muted">Visitors: <span id="visitor-counter">&mdash;</span></p>
 </div>
 </footer>
 
 <!-- Video Modal -->
-<div id="video-modal">
+<div id="video-modal" role="dialog" aria-modal="true" aria-label="Project demo video">
 <div class="video-modal-inner">
-<div class="video-modal-close" id="video-modal-close" aria-label="Close video"><i class="fas fa-xmark"></i></div>
+<button type="button" class="video-modal-close" id="video-modal-close" aria-label="Close video"><i class="fas fa-xmark" aria-hidden="true"></i></button>
 <div class="video-modal-frame" id="video-modal-frame"></div>
 </div>
 </div>
 
 <!-- Back to Top -->
 <button id="back-to-top" class="w-12 h-12 rounded-full text-white shadow-lg flex items-center justify-center" aria-label="Back to top">
-<i class="fas fa-arrow-up"></i>
+<i class="fas fa-arrow-up" aria-hidden="true"></i>
 </button>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
