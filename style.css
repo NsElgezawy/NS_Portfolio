@@ -1323,3 +1323,54 @@ html.minecraft-mode footer .text-heading { color: #FFFFFF; }
   }
   .fade-in { opacity: 1; transform: none; }
 }
+
+/* ---------- Round 3: Now section + creative label contrast (2026-12-20) ---------- */
+.now-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .now-list { grid-template-columns: 1fr 1fr; }
+  .now-item-wide { grid-column: 1 / -1; }
+}
+.now-item { display: flex; gap: 1rem; align-items: flex-start; }
+.now-icon {
+  flex-shrink: 0;
+  width: 2.75rem; height: 2.75rem;
+  border-radius: 0.75rem;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(var(--primary-rgb), 0.12);
+  color: var(--primary);
+  font-size: 1.05rem;
+}
+.now-contact-link { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.now-contact-link:hover { color: var(--accent); }
+html.minecraft-mode .now-icon { border-radius: 0; border: 2px solid var(--border); color: #2F4D16; background: rgba(91, 135, 49, 0.22); }
+html.minecraft-mode .now-contact-link { color: #2F4D16; }
+html.minecraft-mode .now-contact-link:hover { color: #7A4A12; }
+html.research-mode .now-icon { border-radius: 0.25rem; }
+
+/* Creative mode small-label contrast: the blocky-card rule paints .glass
+   light grey (#C6C6C6), but hero stat labels / contact labels are
+   white/blue-100 designed for dark gradients. Keep glass surfaces dark
+   in creative mode (same fix family as research mode). */
+html.minecraft-mode .gradient-bg .glass,
+html.minecraft-mode .glass-dark {
+  background: rgba(43, 43, 43, 0.92) !important;
+  color: #FFFFFF;
+}
+html.minecraft-mode .gradient-bg .text-blue-50,
+html.minecraft-mode .gradient-bg .text-blue-100 { color: #E8F5E9 !important; }
+/* "Problem:/Dataset:" prefixes and other headings inside light cards
+   were forced white by the section-surface rule; keep them dark in cards. */
+html.minecraft-mode .card .text-heading,
+html.minecraft-mode .project-card .text-heading { color: var(--text-primary); }
+/* GPA gradient number: light green/yellow on light card -> dark gradient. */
+html.minecraft-mode .card .text-gradient {
+  background: linear-gradient(135deg, #2F4D16, #7A4A12);
+  -webkit-background-clip: text; background-clip: text;
+}
