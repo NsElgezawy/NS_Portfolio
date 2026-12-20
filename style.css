@@ -1374,3 +1374,92 @@ html.minecraft-mode .card .text-gradient {
   background: linear-gradient(135deg, #2F4D16, #7A4A12);
   -webkit-background-clip: text; background-clip: text;
 }
+
+
+/* ---------- Round 5: Arabic RTL + contributions calendar (2026-12-20) ---------- */
+/* Calendar: the chart itself stays LTR (time flows left->right like GitHub);
+   scrolls horizontally on small screens instead of shrinking to unreadable. */
+.gh-calendar-scroll { overflow-x: auto; direction: ltr; }
+.gh-calendar-scroll img { min-width: 640px; }
+html.minecraft-mode .gh-calendar-card,
+html.research-mode .gh-calendar-card { color: var(--text-primary); }
+html.minecraft-mode .gh-calendar-card .text-muted { color: var(--text-secondary); }
+
+/* Arabic typography: Cairo for everything (Press Start 2P / Merriweather /
+   Space Grotesk have no Arabic glyphs), no letter-spacing (it breaks Arabic
+   letter joining) and no uppercase transforms. */
+html[dir="rtl"] body,
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4,
+html[dir="rtl"] .font-display, html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .status-badge, html[dir="rtl"] .video-badge,
+html[dir="rtl"] .loader-text, html[dir="rtl"] .tag-pill,
+html[dir="rtl"].minecraft-mode h1, html[dir="rtl"].minecraft-mode h2,
+html[dir="rtl"].minecraft-mode h3, html[dir="rtl"].minecraft-mode .font-display,
+html[dir="rtl"].research-mode body, html[dir="rtl"].research-mode h1,
+html[dir="rtl"].research-mode h2, html[dir="rtl"].research-mode h3 {
+  font-family: 'Cairo', 'Inter', sans-serif !important;
+}
+html[dir="rtl"] .eyebrow, html[dir="rtl"] .status-badge, html[dir="rtl"] .video-badge {
+  letter-spacing: 0; text-transform: none;
+}
+html[dir="rtl"] .eyebrow::before { content: '\\\ '; }
+#lang-toggle { font-family: 'Cairo', 'Inter', sans-serif; }
+
+/* RTL mirroring for physical-direction utilities used across the site. */
+html[dir="rtl"] .space-x-2 > * + * { margin-left: 0; margin-right: 0.5rem; }
+html[dir="rtl"] .space-x-3 > * + * { margin-left: 0; margin-right: 0.75rem; }
+html[dir="rtl"] .space-x-5 > * + * { margin-left: 0; margin-right: 1.25rem; }
+@media (min-width: 1280px) {
+  html[dir="rtl"] .xl\:space-x-7 > * + * { margin-left: 0; margin-right: 1.75rem; }
+}
+html[dir="rtl"] .mr-1 { margin-right: 0; margin-left: 0.25rem; }
+html[dir="rtl"] .mr-2 { margin-right: 0; margin-left: 0.5rem; }
+html[dir="rtl"] .mr-3 { margin-right: 0; margin-left: 0.75rem; }
+html[dir="rtl"] .mr-4 { margin-right: 0; margin-left: 1rem; }
+html[dir="rtl"] .ml-0\.5 { margin-left: 0; margin-right: 0.125rem; }
+html[dir="rtl"] .ml-2 { margin-left: 0; margin-right: 0.5rem; }
+@media (min-width: 640px) {
+  html[dir="rtl"] .sm\:mr-6 { margin-right: 0; margin-left: 1.5rem; }
+}
+html[dir="rtl"] .tag-pill { margin: 0 0 4px 4px; }
+html[dir="rtl"] #project-search { padding-left: 1rem; padding-right: 2.5rem; }
+html[dir="rtl"] .fa-magnifying-glass.absolute { left: auto; right: 1rem; }
+html[dir="rtl"] .timeline-rail {
+  border-left: 0; border-right: 4px solid rgba(var(--primary-rgb), 0.4);
+  padding-left: 0; padding-right: 2.5rem;
+}
+html[dir="rtl"] .timeline-item::before { left: auto; right: -42px; }
+@media (max-width: 768px) {
+  html[dir="rtl"] .timeline-item::before { right: -30px; }
+}
+html[dir="rtl"] .status-badge-float { right: auto; left: 10px; }
+html[dir="rtl"] .video-badge { left: auto; right: 10px; }
+html[dir="rtl"] #mode-menu-dropdown { right: auto; left: 0; }
+html[dir="rtl"] #back-to-top { right: auto; left: 1.5rem; }
+html[dir="rtl"] .skip-link { left: auto; right: -9999px; border-radius: 0 0 0 0.5rem; }
+html[dir="rtl"] .skip-link:focus { right: 0; }
+/* Numbers, emails, URLs and code-ish strings stay LTR inside Arabic text. */
+html[dir="rtl"] .break-all, html[dir="rtl"] .stat-number { direction: ltr; unicode-bidi: embed; }
+/* Contact form (#8): glass panel on the gradient contact section. */
+.contact-form { border-radius: 1rem; padding: 1.75rem; text-align: start; }
+.contact-form-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) { .contact-form-grid { grid-template-columns: 1fr 1fr; } }
+.contact-form label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.35rem; color: #E0F2FE; }
+.contact-form input, .contact-form textarea {
+  width: 100%; border-radius: 0.65rem; border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.92); color: #1B3136;
+  padding: 0.65rem 0.9rem; margin-bottom: 1rem; font: inherit;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent;
+}
+.contact-form-submit { width: 100%; border: 0; cursor: pointer; }
+.contact-form-submit:disabled { opacity: 0.65; cursor: wait; transform: none; }
+.contact-form-status { min-height: 1.4em; margin-top: 0.85rem; text-align: center; font-size: 0.9rem; font-weight: 600; }
+.contact-form-status.is-success { color: #86EFAC; }
+.contact-form-status.is-error { color: #FCA5A5; }
+html.minecraft-mode .contact-form { border-radius: 0; }
+html.minecraft-mode .contact-form input, html.minecraft-mode .contact-form textarea { border-radius: 0; }
+html.research-mode .contact-form { border-radius: 0.25rem; }
+html.research-mode .contact-form input, html.research-mode .contact-form textarea { border-radius: 0.25rem; }
+

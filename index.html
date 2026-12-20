@@ -32,14 +32,14 @@
 </script>
 <script>
 /* Apply saved theme/mode before first paint to avoid a flash of the wrong theme */
-(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');var m=localStorage.getItem('specialMode');if(m==='creative')document.documentElement.classList.add('minecraft-mode');else if(m==='research')document.documentElement.classList.add('research-mode');}catch(e){}})();
+(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');var m=localStorage.getItem('specialMode');if(m==='creative')document.documentElement.classList.add('minecraft-mode');else if(m==='research')document.documentElement.classList.add('research-mode');var l=localStorage.getItem('lang');if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl';}}catch(e){}})();
 </script>
 
 <link rel="stylesheet" href="tailwind.css">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&family=Merriweather:wght@400;700;900&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -90,6 +90,7 @@
 <a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link hidden lg:inline-flex btn-primary !py-2 !px-4 text-sm">
 <i class="fas fa-download mr-2" aria-hidden="true"></i> Resume
 </a>
+<button id="lang-toggle" class="h-11 min-w-11 px-2.5 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors font-semibold text-sm" aria-label="Switch to Arabic" title="Switch to Arabic"><span id="lang-toggle-label">عربي</span></button>
 <button id="theme-toggle" class="w-11 h-11 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors" aria-label="Toggle theme">
 <i class="fas fa-moon dark:hidden" aria-hidden="true"></i>
 <i class="fas fa-sun hidden dark:block" aria-hidden="true"></i>
@@ -1158,6 +1159,14 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NsElgezawy&theme=minimal&hide_border=true&bg_color=00000000&color=007D9C&line=4F46E5&point=007D9C" alt="GitHub contribution activity graph for NsElgezawy" loading="lazy" decoding="async">
 </div>
 
+<div class="gh-stat-card gh-calendar-card mb-10 fade-in">
+<h3 class="text-xl font-bold mb-1 px-3 pt-3">Contribution Calendar</h3>
+<p class="text-sm text-muted mb-3 px-3">Live from GitHub — updated daily</p>
+<div class="gh-calendar-scroll" dir="ltr">
+<img src="https://ghchart.rshah.org/007D9C/NsElgezawy" alt="GitHub contribution calendar for NsElgezawy" loading="lazy" decoding="async">
+</div>
+</div>
+
 <div class="grid md:grid-cols-2 gap-8">
 <div class="fade-in card p-6">
 <h3 class="text-xl font-bold mb-4">Open Source Projects</h3>
@@ -1198,6 +1207,34 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <i class="fab fa-linkedin mr-2" aria-hidden="true"></i> Connect on LinkedIn
 </a>
 </div>
+</div>
+
+<!-- Contact Form -->
+<div class="max-w-4xl mx-auto mb-10 fade-in">
+<form id="contact-form" class="contact-form glass-dark" action="https://formspree.io/f/mgaynepe" method="POST">
+<h3 class="text-xl font-bold mb-4 text-center font-display">Send a Message</h3>
+<div class="contact-form-grid">
+<div>
+<label for="cf-name">Your name</label>
+<input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="Your name">
+</div>
+<div>
+<label for="cf-email">Your email</label>
+<input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="Your email">
+</div>
+</div>
+<div>
+<label for="cf-subject">Subject</label>
+<input id="cf-subject" name="subject" type="text" autocomplete="off" placeholder="Subject">
+</div>
+<div>
+<label for="cf-message">Message</label>
+<textarea id="cf-message" name="message" rows="5" required placeholder="Write your message..."></textarea>
+</div>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<button type="submit" class="btn-primary contact-form-submit"><i class="fas fa-paper-plane mr-2" aria-hidden="true"></i><span id="cf-submit-label">Send Message</span></button>
+<p id="cf-status" class="contact-form-status" role="status" aria-live="polite"></p>
+</form>
 </div>
 
 <!-- Contact Links -->
@@ -1279,5 +1316,6 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </button>
 
 <script src="script.js" defer></script>
+<script data-goatcounter="https://nselgezawy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
