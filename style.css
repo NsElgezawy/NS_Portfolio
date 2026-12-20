@@ -944,12 +944,10 @@ html.minecraft-mode #creative-badge {
 }
 
 /* ---------- Label Swaps (stats / section titles) ---------- */
-.label-mc, .label-terminal, .label-research { display: none; }
+.label-mc, .label-research { display: none; }
 html.minecraft-mode .label-mc { display: inline; }
-html.terminal-mode .label-terminal { display: inline; }
 html.research-mode .label-research { display: inline; }
 html.minecraft-mode .label-normal,
-html.terminal-mode .label-normal,
 html.research-mode .label-normal { display: none; }
 
 /* ---------- Mode Switcher Dropdown ---------- */
@@ -1058,269 +1056,6 @@ html.research-mode .label-normal { display: none; }
 }
 
 .mode-option.active .mode-check { opacity: 1; }
-
-/* =====================================================
-   Terminal Mode — Hacker / CLI Easter Egg
-   Scoped entirely under html.terminal-mode.
-   ===================================================== */
-
-html.terminal-mode {
-  --primary: #00ff88;
-  --secondary: #00cc6a;
-  --accent: #00ff88;
-  --background: #0a0a0a;
-  --surface: #0d0d0d;
-  --surface-2: #111315;
-  --text-primary: #00ff88;
-  --text-secondary: #00cc6a;
-  --border: #00ff88;
-  --highlight: #00ff88;
-
-  --primary-rgb: 0, 255, 136;
-  --secondary-rgb: 0, 204, 106;
-  --accent-rgb: 0, 255, 136;
-  --surface-rgb: 13, 13, 13;
-  --background-rgb: 10, 10, 10;
-  --highlight-rgb: 0, 255, 136;
-}
-
-html.terminal-mode body {
-  font-family: var(--font-mono);
-}
-
-html.terminal-mode h1,
-html.terminal-mode h2,
-html.terminal-mode h3,
-html.terminal-mode h4,
-html.terminal-mode .font-display {
-  font-family: var(--font-mono) !important;
-  text-transform: none;
-}
-
-html.terminal-mode .eyebrow::before { content: '$ '; }
-
-/* Scanline / CRT-ish overlay */
-html.terminal-mode body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: repeating-linear-gradient(
-    0deg,
-    rgba(0, 255, 136, 0.025) 0px,
-    rgba(0, 255, 136, 0.025) 1px,
-    transparent 1px,
-    transparent 3px
-  );
-}
-
-html.terminal-mode .dot-grid {
-  background-image: radial-gradient(rgba(0, 255, 136, 0.12) 1px, transparent 1px);
-  background-size: 22px 22px;
-}
-
-/* ---------- Terminal Cards & Windows ---------- */
-html.terminal-mode .card,
-html.terminal-mode .gh-stat-card,
-html.terminal-mode .glass,
-html.terminal-mode .glass-dark {
-  border-radius: 2px !important;
-  border: 1px solid var(--border) !important;
-  background: var(--surface);
-  box-shadow: 0 0 18px rgba(0, 255, 136, 0.06);
-}
-
-html.terminal-mode nav.nav-glass {
-  background: rgba(10, 10, 10, 0.92);
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 0 18px rgba(0, 255, 136, 0.08);
-}
-
-html.terminal-mode .card-hover:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 0 26px rgba(0, 255, 136, 0.22);
-  border-color: var(--primary) !important;
-}
-
-html.terminal-mode .project-card {
-  border-radius: 2px !important;
-  border: 1px solid var(--border) !important;
-  background: var(--surface);
-}
-
-html.terminal-mode .project-card:hover {
-  box-shadow: 0 0 28px rgba(0, 255, 136, 0.25);
-  border-color: var(--primary) !important;
-}
-
-/* Terminal window chrome on project thumbnails */
-html.terminal-mode .project-card { position: relative; }
-html.terminal-mode .video-thumb,
-html.terminal-mode .thumb-only { position: relative; }
-
-html.terminal-mode .video-thumb::before,
-html.terminal-mode .thumb-only::before {
-  content: '> ' attr(data-term-cmd);
-  position: absolute;
-  top: 0; left: 0;
-  max-width: calc(100% - 84px);
-  height: 1.7rem;
-  z-index: 4;
-  display: flex;
-  align-items: center;
-  padding: 0 0.6rem;
-  background: #000;
-  color: var(--primary);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  border-bottom: 1px solid var(--border);
-  border-right: 1px solid var(--border);
-}
-
-html.terminal-mode .video-thumb::after,
-html.terminal-mode .thumb-only::after {
-  content: '[\2013] [\25A1] [\00D7]';
-  position: absolute;
-  top: 0; right: 0;
-  height: 1.7rem;
-  z-index: 4;
-  display: flex;
-  align-items: center;
-  padding: 0 0.6rem;
-  background: #000;
-  color: var(--primary);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.05em;
-  border-bottom: 1px solid var(--border);
-}
-
-/* Generic card window chrome (skills / education / experience / certs) */
-html.terminal-mode .card {
-  position: relative;
-}
-
-/* ---------- Terminal Cursor ---------- */
-html.terminal-mode .typing-cursor {
-  background: var(--primary);
-  box-shadow: 0 0 6px rgba(0, 255, 136, 0.7);
-}
-
-.term-cursor-block {
-  display: inline-block;
-  width: 0.55em;
-  height: 1em;
-  background: #00ff88;
-  margin-left: 2px;
-  vertical-align: -0.15em;
-  animation: cursor-blink 1s steps(2, start) infinite;
-}
-
-/* ---------- Typing Reveal for Sections ---------- */
-html.terminal-mode .fade-in {
-  clip-path: inset(0 100% 0 0);
-}
-
-html.terminal-mode .fade-in.visible {
-  clip-path: inset(0 0 0 0);
-  transition: clip-path 0.7s steps(24, end), opacity 0.3s ease;
-}
-
-/* ---------- Terminal Hero Block ---------- */
-html.terminal-mode #hero-normal-block { display: none; }
-
-#hero-terminal-block {
-  display: none;
-  text-align: left;
-  max-width: 32rem;
-  margin: 0 auto 2rem auto;
-  background: rgba(0, 0, 0, 0.55);
-  border: 1px solid #00ff88;
-  padding: 1.25rem 1.5rem;
-  font-size: 0.85rem;
-  line-height: 1.9;
-}
-
-html.terminal-mode #hero-terminal-block { display: block; }
-
-#hero-terminal-block .term-prompt {
-  color: #6affb0;
-  opacity: 0.85;
-}
-
-/* ---------- Terminal Mode Toggle Button Accent ---------- */
-html.terminal-mode #theme-toggle,
-html.terminal-mode #mode-menu-btn {
-  border-color: var(--border) !important;
-}
-
-html.terminal-mode #mode-menu-dropdown {
-  border-radius: 2px !important;
-  border-color: var(--border) !important;
-  background: var(--surface);
-  box-shadow: 0 0 22px rgba(0, 255, 136, 0.12) !important;
-}
-
-html.terminal-mode .mode-option { border-radius: 2px !important; }
-html.terminal-mode .mode-option:hover { background: rgba(0, 255, 136, 0.08); }
-html.terminal-mode .mode-option.active { background: rgba(0, 255, 136, 0.12); }
-
-/* ---------- Terminal Logo ---------- */
-.logo-terminal-text,
-.logo-research-text {
-  display: none;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 1.05rem;
-  color: var(--text-primary);
-}
-
-html.terminal-mode .logo-hex,
-html.terminal-mode .logo-pulse,
-html.terminal-mode .mc-indicator,
-html.terminal-mode .logo-pickaxe,
-html.terminal-mode .logo-text {
-  display: none !important;
-}
-
-html.terminal-mode .logo-terminal-text {
-  display: inline-block;
-}
-
-html.terminal-mode .logo-terminal-text::after {
-  content: '';
-  display: inline-block;
-  width: 0.5em;
-  height: 1em;
-  background: var(--primary);
-  margin-left: 4px;
-  vertical-align: -0.15em;
-  animation: cursor-blink 1s steps(2, start) infinite;
-}
-
-/* ---------- Terminal Projects Intro ---------- */
-#projects-terminal-intro {
-  display: none;
-}
-
-html.terminal-mode #projects-terminal-intro {
-  display: block;
-  text-align: left;
-  max-width: 36rem;
-  margin: 0 auto 2.5rem auto;
-  background: #000;
-  border: 1px solid var(--primary);
-  padding: 1rem 1.25rem;
-  font-size: 0.78rem;
-  line-height: 1.9;
-  color: var(--primary);
-}
-
-#projects-terminal-intro .term-prompt { color: #6affb0; }
 
 /* =====================================================
    Research Mode — Academic / arXiv-Inspired Easter Egg
@@ -1506,4 +1241,39 @@ html.research-mode .cite-number {
   color: var(--primary);
   margin-right: 0.4rem;
   font-family: var(--font-mono);
+}
+
+/* ---------- Research Mode Contrast Fixes ----------
+   The academic card rule above paints .glass/.glass-dark with the light
+   --surface color, but the hero stats and contact cards carry white /
+   blue-100 text designed for dark gradient backgrounds, so the text
+   vanished. Keep those surfaces dark burgundy in research mode. */
+html.research-mode .gradient-bg .glass,
+html.research-mode .glass-dark {
+  background: rgba(60, 12, 12, 0.55) !important;
+  border: 1px solid rgba(255, 255, 255, 0.45) !important;
+  color: #FFFFFF;
+}
+html.research-mode .glass-dark:hover {
+  background: rgba(92, 20, 20, 0.75) !important;
+}
+html.research-mode .gradient-bg .text-blue-50,
+html.research-mode .gradient-bg .text-blue-100 {
+  color: #F5E9E2 !important;
+}
+html.research-mode .gradient-bg .eyebrow {
+  color: #F0C9A8;
+}
+html.research-mode .btn-outline:hover {
+  color: var(--secondary);
+}
+html.research-mode .tag-pill {
+  color: var(--text-primary);
+}
+
+/* ---------- Project cards without thumbnails ---------- */
+.project-thumb-fallback {
+  min-height: 120px;
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.18), rgba(var(--accent-rgb), 0.18));
+  position: relative;
 }

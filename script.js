@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---------- Mode Switcher (Professional / Creative / Terminal / Research) ---------- */
+  /* ---------- Mode Switcher (Professional / Creative / Research) ---------- */
   /* Only one special mode may be active at a time, selected from a single
      dropdown menu. Fully reversible and persisted independently from the
      dark/light theme. */
@@ -45,7 +45,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const specialModes = {
     none: { className: null, icon: '&#127917;', label: 'Modes' },
     creative: { className: 'minecraft-mode', icon: '&#9935;&#65039;', label: 'Creative Mode' },
-    terminal: { className: 'terminal-mode', icon: '&#9000;&#65039;', label: 'Terminal Mode' },
     research: { className: 'research-mode', icon: '&#128218;', label: 'Research Mode' }
   };
 
@@ -119,6 +118,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function migrateLegacySpecialMode() {
     const stored = localStorage.getItem('specialMode');
+    if (stored === 'terminal') return 'none';
     if (stored) return stored;
     if (localStorage.getItem('creativeMode') === 'on') return 'creative';
     return 'none';

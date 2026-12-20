@@ -60,7 +60,6 @@
 <span class="logo-pulse"></span>
 <span class="mc-indicator" aria-hidden="true" title="Creative Mode active"></span>
 <span class="logo-text hidden sm:inline">Anas <span>El-Gezawy</span></span>
-<span class="logo-terminal-text">NS &gt;_</span>
 <span class="logo-research-text">NS <span class="logo-research-divider">|</span> Research Portfolio</span>
 </a>
 <div class="hidden md:flex items-center space-x-7 text-sm">
@@ -101,14 +100,6 @@
 <span class="mode-option-text">
 <span class="mode-option-title">Creative Mode</span>
 <span class="mode-option-sub">Minecraft-inspired Easter egg</span>
-</span>
-<i class="fas fa-check mode-check" aria-hidden="true"></i>
-</button>
-<button type="button" class="mode-option" data-mode="terminal" role="menuitem">
-<span class="mode-option-icon" aria-hidden="true">&#9000;&#65039;</span>
-<span class="mode-option-text">
-<span class="mode-option-title">Terminal Mode</span>
-<span class="mode-option-sub">Hacker / CLI aesthetic</span>
 </span>
 <i class="fas fa-check mode-check" aria-hidden="true"></i>
 </button>
@@ -181,7 +172,7 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 <!-- Quick Stats -->
 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto glass rounded-2xl py-6 px-4">
 <div>
-<div class="stat-number text-3xl md:text-4xl font-bold" data-count="15" data-suffix="+">0</div>
+<div class="stat-number text-3xl md:text-4xl font-bold" data-count="20" data-suffix="+">0</div>
 <p class="text-sm text-blue-100 mt-1"><span class="label-normal">AI Projects</span><span class="label-mc">Completed Quests</span></p>
 </div>
 <div>
@@ -807,7 +798,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <span class="tag-pill">NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">GNN</span><span class="tag-pill">XAI</span>
 </div>
 <div class="flex flex-wrap gap-4 text-sm font-semibold">
-<span class="inline-flex items-center text-muted"><i class="fas fa-lock mr-2"></i>Repository coming soon</span>
+<a href="https://github.com/NsElgezawy/CredibilityGraphAI" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
 </div>
 </div>
 </div>
@@ -869,6 +860,114 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 </div>
 
+<div class="project-card fade-in" data-category="nlp,ml">
+<div class="thumb-only project-thumb-fallback">
+<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Smart Customer Support — Multi-Agent</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Customer complaints need traceable, evidence-based replies grounded in official policy, not free-form guesses.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Policy PDF extraction &amp; chunking, bge-m3 embeddings with a FAISS index, citation-backed retrieval, and a five-agent pipeline with guardrails and human-approval routing.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Data preparation and retrieval complete; agent integration built, interface and evaluation in progress.</p>
+<div class="flex flex-wrap mb-4">
+<span class="tag-pill">Python</span><span class="tag-pill">RAG</span><span class="tag-pill">FAISS</span><span class="tag-pill">Multi-Agent</span><span class="tag-pill">NLP</span>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a href="https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+</div>
+</div>
+</div>
+
+<div class="project-card fade-in" data-category="nlp,ml">
+<div class="thumb-only project-thumb-fallback">
+<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Arabic ClaimGraph</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Extract claims and build claim graphs from Arabic online discussions without manual annotation.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> ExaASC-derived Twitter data: 6,826 replies across 340 main posts with support / deny / comment labels.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Preprocessing complete — audited, cleaned, leakage-checked grouped splits, 66/66 validation checks passed. Claim extraction and graph construction planned.</p>
+<div class="flex flex-wrap mb-4">
+<span class="tag-pill">Python</span><span class="tag-pill">Arabic NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">Data Pipeline</span>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a href="https://github.com/NsElgezawy/Arabic-ClaimGraph" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+</div>
+</div>
+</div>
+
+<div class="project-card fade-in" data-category="cv,ml">
+<div class="thumb-only project-thumb-fallback">
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">PCB Defect Detection CV</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Detect and classify manufacturing defects on printed circuit boards.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> SURF template registration, morphological candidate detection, CNN crop classification, and a validation-selected hybrid fusion policy.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 96.08% detection F1 @ IoU 0.30 on validation; 90.24% matched-box classification Macro-F1.</p>
+<div class="flex flex-wrap mb-4">
+<span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Computer Vision</span>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a href="https://github.com/NsElgezawy/PCB-Defect-Detection-CV" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+</div>
+</div>
+</div>
+
+<div class="project-card fade-in" data-category="ml">
+<div class="thumb-only project-thumb-fallback">
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">CreativeBoard</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Screenshots are not enough when explaining an idea live — you need to draw over anything on screen.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Approach:</span> Local-first Windows app: transparent click-through overlay with pen/highlighter/laser tools, plus a layered vector canvas with undo/redo and PNG/SVG/PDF export. Fully offline, no account or telemetry.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 188 automated tests; packaged Windows executable with CI releases.</p>
+<div class="flex flex-wrap mb-4">
+<span class="tag-pill">Python</span><span class="tag-pill">PySide6</span><span class="tag-pill">Qt 6</span><span class="tag-pill">Desktop App</span>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a href="https://github.com/NsElgezawy/CreativeBoard" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+</div>
+</div>
+</div>
+
+<div class="project-card fade-in" data-category="cv,ml">
+<div class="thumb-only project-thumb-fallback">
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Lung &amp; Colon Cancer Classification</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify lung and colon histopathology tissue types with explainable, uncertainty-aware predictions.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> 25,000 histopathology images, five tissue classes.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Custom CNN, VGG16, ResNet50, and ViT with a soft-voting ensemble, Grad-CAM explainability, out-of-distribution detection, and MC-Dropout uncertainty.</p>
+<div class="flex flex-wrap mb-4">
+<span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Flask</span><span class="tag-pill">Grad-CAM</span>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a href="https://github.com/NsElgezawy/MultiModel-LungCancerDetection-API" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>Repository</a>
+</div>
+</div>
+</div>
+
+<div class="project-card fade-in" data-category="ml,cv">
+<div class="thumb-only project-thumb-fallback">
+<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">QALAM — Smart Pen</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Digitize handwriting without giving up real ink on ordinary paper.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> A smart pen with a real-ink refill, Seeed XIAO nRF52840 with integrated IMU, FSR 402 pressure sensing, and BLE streaming for handwriting capture.</p>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Hardware prototype in development.</p>
+<div class="flex flex-wrap mb-4">
+<span class="tag-pill">Embedded</span><span class="tag-pill">BLE</span><span class="tag-pill">IMU</span><span class="tag-pill">Hardware</span>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2"></i>GitHub Profile</a>
+</div>
+</div>
+</div>
+
 </div>
 
 <p id="no-results" class="text-center text-muted mt-10 hidden">No projects match your search.</p>
@@ -899,7 +998,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 <div class="flex items-start card p-4 fade-in">
 <i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
-<span>Built 15+ AI &amp; Data Science projects across NLP, CV, and RL</span>
+<span>Built 20+ AI &amp; Data Science projects across NLP, CV, and RL</span>
 </div>
 <div class="flex items-start card p-4 fade-in">
 <i class="fas fa-circle-check text-green-500 mt-1 mr-3"></i>
@@ -915,7 +1014,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <div class="max-w-4xl mx-auto card p-8 fade-in" style="background: linear-gradient(135deg, rgba(var(--primary-rgb),0.06), rgba(var(--accent-rgb),0.06));">
 <h3 class="text-xl font-bold mb-4 text-center font-display">Quick Highlights</h3>
 <div class="grid sm:grid-cols-2 gap-3 text-sm">
-<div class="flex items-center"><i class="fas fa-diagram-project text-[var(--primary)] mr-2"></i>15+ AI Projects Completed</div>
+<div class="flex items-center"><i class="fas fa-diagram-project text-[var(--primary)] mr-2"></i>20+ AI Projects Completed</div>
 <div class="flex items-center"><i class="fas fa-briefcase text-[var(--primary)] mr-2"></i>3+ Professional Internships</div>
 <div class="flex items-center"><i class="fas fa-certificate text-[var(--primary)] mr-2"></i>10+ Technical Certifications</div>
 <div class="flex items-center"><i class="fas fa-graduation-cap text-[var(--primary)] mr-2"></i>AI Student at Menoufia University</div>
