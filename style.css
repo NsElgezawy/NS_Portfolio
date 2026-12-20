@@ -1463,3 +1463,69 @@ html.minecraft-mode .contact-form input, html.minecraft-mode .contact-form texta
 html.research-mode .contact-form { border-radius: 0.25rem; }
 html.research-mode .contact-form input, html.research-mode .contact-form textarea { border-radius: 0.25rem; }
 
+
+/* ---------- Round 6 fix: nav spacing RTL + EN crowding (2026-12-20) ----------
+   Root cause (Arabic): Tailwind's .space-x-5 > :not([hidden]) ~ :not([hidden])
+   has specificity 0,3,0, so it beat the round-5 RTL mirror rule
+   html[dir="rtl"] .space-x-5 > * + * (0,2,1). The physical margin-left
+   survived, so in RTL the gap landed after each link instead of before it:
+   no gap between the first two links (الرئيسية / الآن), trailing gap at the
+   far end. Fix: nav rows use flex `gap` (direction-agnostic, mirrors for
+   free) with the space-x margins neutralized, plus a winning-specificity
+   RTL mirror for any other space-x use.
+   Root cause (English): 9 links + logo text + Resume + lang + theme + mode
+   label need ~1130px, but the inner container is only ~960px at 1024px
+   viewport (and links were shown from md/768px). The links flex item
+   shrank and its text spilled under the Resume button (Contact overlapped).
+   Fix: tighter link size/gap, logo text + mode label hidden below 1280px,
+   slimmer Resume padding, wider container cap, and the desktop link row
+   only appears at >=1024px (hamburger menu below that). No links removed. */
+.nav-inner { max-width: 90rem; }
+.nav-row { gap: 1rem; }
+.logo-mark, .nav-links, .nav-actions { flex-shrink: 0; }
+.nav-links { gap: 0.8rem; font-size: 0.82rem; }
+.nav-links a { white-space: nowrap; }
+.nav-actions { gap: 0.45rem; }
+nav .nav-actions .btn-primary { padding: 0.5rem 0.85rem !important; }
+html.minecraft-mode nav .nav-actions .btn-primary { font-size: 0.68rem; }
+@media (min-width: 1280px) {
+  .nav-links { gap: 1rem; font-size: 0.875rem; }
+}
+@media (min-width: 1536px) {
+  .nav-links { gap: 1.3rem; }
+}
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  .nav-inner { padding-left: 1.25rem; padding-right: 1.25rem; }
+}
+@media (max-width: 1279.98px) {
+  nav .logo-text { display: none; }
+  #mode-menu-btn .mode-label { display: none; }
+  /* Research logo is a wide text lockup; show the hex mark instead here. */
+  html.research-mode .logo-research-text { display: none; }
+  html.research-mode .logo-hex { display: block !important; }
+}
+@media (max-width: 1023.98px) {
+  .nav-links { display: none !important; }
+  #mobile-menu-btn { display: flex; }
+  #mobile-menu { display: block; }
+}
+/* Winning-specificity RTL mirror for space-x utilities (see root cause). */
+html[dir="rtl"] .space-x-2 > :not([hidden]) ~ :not([hidden]) { margin-left: 0; margin-right: 0.5rem; }
+html[dir="rtl"] .space-x-3 > :not([hidden]) ~ :not([hidden]) { margin-left: 0; margin-right: 0.75rem; }
+html[dir="rtl"] .space-x-5 > :not([hidden]) ~ :not([hidden]) { margin-left: 0; margin-right: 1.25rem; }
+@media (min-width: 1280px) {
+  html[dir="rtl"] .xl\:space-x-7 > :not([hidden]) ~ :not([hidden]) { margin-left: 0; margin-right: 1.75rem; }
+}
+/* Nav rows space with gap only: neutralize space-x margins in LTR and RTL
+   (selector specificity beats both Tailwind and the RTL mirror above). */
+.nav-links.space-x-5 > :not([hidden]) ~ :not([hidden]),
+.nav-actions.space-x-2 > :not([hidden]) ~ :not([hidden]),
+html[dir="rtl"] .nav-links.space-x-5 > :not([hidden]) ~ :not([hidden]),
+html[dir="rtl"] .nav-actions.space-x-2 > :not([hidden]) ~ :not([hidden]) { margin-left: 0; margin-right: 0; }
+/* Creative logo text is Press Start 2P (~1em per glyph), far wider than the
+   professional lockup; shrink it and keep it hidden until very wide screens
+   so Creative nav cannot crowd out the links either. */
+html.minecraft-mode nav .logo-text { font-size: 0.85rem; }
+@media (max-width: 1535.98px) {
+  html.minecraft-mode nav .logo-text { display: none; }
+}
