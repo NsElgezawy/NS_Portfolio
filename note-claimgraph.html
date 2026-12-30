@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Arabic replies belong in the same split · Anas El-Gezawy</title>
+<link rel="icon" href="assets/optimized/favicon-64.png">
+<link rel="canonical" href="https://nselgezawy.github.io/NS_Portfolio/note-claimgraph.html">
+<link rel="stylesheet" href="tailwind.css"><link rel="stylesheet" href="style.css">
+<script defer src="translations.js"></script><script defer src="tools.js"></script>
+<body class="reader"><main>
+<header><a href="index.html">Anas El-Gezawy</a><button data-palette>Ctrl + K</button><button id="language">عربي</button></header>
+<p class="eyebrow">Technical Blog</p><h1>Why Arabic replies belong in the same split</h1>
+<p>Two posts can have different wording and still share the same reply. Splitting by post ID alone lets that reply appear in both training and evaluation.</p><p>In the ExaASC pilot, 340 source posts reduce to 335 distinct texts. Normalizing replies exposes another connection. If two posts share a reply, assign them to the same group. If a third post connects to either one, keep all three together.</p><p>M1 predicts the proportions of positive, neutral and negative replies. A baseline that always predicts the training average scored 0.1999 mean absolute error on the test set. Arabic BERT with Ridge reduced it to 0.1495, a 25.2% reduction.</p><p>That comparison measures sentiment proportions. It says nothing about the realism of generated replies. Those need their own evaluation.</p><a class="entry" href="project-claimgraph.html">Arabic ClaimGraph</a><a href="index.html?feedback=claimgraph#contact">Send private feedback</a><section class="discussion">
+<h2>Public comments</h2>
+<a href="https://github.com/NsElgezawy/NS_Portfolio/discussions/1" target="_blank" rel="noopener">Join the discussion on GitHub</a>
+<div data-discussion="1"></div></section>
+<footer><a href="index.html#projects">Projects</a><a href="index.html#blog">Technical Blog</a><button data-share>Copy link</button></footer>
+</main></body></html>

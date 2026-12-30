@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arabic ClaimGraph · Anas El-Gezawy</title>
+<link rel="icon" href="assets/optimized/favicon-64.png">
+<link rel="canonical" href="https://nselgezawy.github.io/NS_Portfolio/project-claimgraph.html">
+<link rel="stylesheet" href="tailwind.css"><link rel="stylesheet" href="style.css">
+<script defer src="translations.js"></script><script defer src="tools.js"></script>
+<body class="reader"><main>
+<header><a href="index.html">Anas El-Gezawy</a><button data-palette>Ctrl + K</button><button id="language">عربي</button></header>
+<p class="eyebrow">Case study</p><h1>Arabic ClaimGraph</h1>
+
+<div class="tokens"><b>Complete</b> 2026 · Python · Arabic NLP · BERT · Ridge</div>
+<div class="flow" dir="ltr"><span>Arabic post</span><span>BERT + Ridge</span><span>MAE 0.1495</span></div>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Predict the sentiment distribution of replies to an Arabic post.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> ExaASC pilot, 340 original posts grouped to prevent reply leakage.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> M1 test MAE 0.1495 with Arabic BERT + Ridge, down from 0.1999.</p>
+<h2>Design notes</h2><p>The target is a distribution across positive, neutral and negative replies. Grouping posts that share normalized replies keeps duplicated language out of competing splits.</p>
+<a class="evidence" href="https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/M1/figures/model_comparison.png" target="_blank" rel="noopener"><img loading="lazy" src="https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/M1/figures/model_comparison.png" alt="M1 model comparison"><span>M1 model comparison ↗</span></a><a class="evidence" href="https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/figures/emotion_detection/emotion_detection_overview.png" target="_blank" rel="noopener"><img loading="lazy" src="https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/figures/emotion_detection/emotion_detection_overview.png" alt="Emotion detection overview"><span>Emotion detection overview ↗</span></a>
+<div class="references"><a href="https://github.com/NsElgezawy/Arabic-ClaimGraph" target="_blank" rel="noopener">Repository</a><a href="index.html#contact">Contact</a></div>
+<footer><a href="index.html#projects">Projects</a><a href="index.html#blog">Technical Blog</a><button data-share>Copy link</button></footer>
+</main></body></html>

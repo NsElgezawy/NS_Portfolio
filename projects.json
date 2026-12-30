@@ -1,0 +1,359 @@
+{
+  "sentinel": {
+    "year": "2025",
+    "flow": "Sentinel-2 / CNN / Land cover",
+    "note": "A single accuracy score hides confusion between visually similar land types. A useful follow-up is to compare errors by class and geographic region.",
+    "title": "Land Type Classification (Sentinel-2)",
+    "category": "cv,ml",
+    "tags": [
+      "Python",
+      "Remote Sensing",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Classify terrain types from satellite imagery for environmental monitoring.",
+      "Dataset:": "EuroSAT Sentinel-2, 27,000+ image samples, 10 land-cover classes.",
+      "Architecture:": "CNN-based deep learning classifier with image preprocessing pipeline.",
+      "Metrics:": "92% accuracy · 89% F1-score."
+    },
+    "image": "assets/optimized/land-type-classification.webp",
+    "alt": "Land Type Classification Sentinel-2 demo thumbnail",
+    "repo": "https://github.com/NsElgezawy/Land-Type-Classification-Sentinel-2-",
+    "video": "TJZ4OyyqDVA",
+    "chart": {
+      "Accuracy": 92,
+      "F1": 89
+    }
+  },
+  "vision": {
+    "year": "2025",
+    "flow": "Image / Caption / Story / Translation",
+    "note": "The caption is the handoff between vision and writing. Comparing it with the input image helps isolate whether an invented detail appeared before or during story generation.",
+    "title": "AI-Vision-Pipeline",
+    "category": "cv,nlp,ml",
+    "tags": [
+      "Python",
+      "Computer Vision",
+      "Gradio",
+      "Azure"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Turn an image into a translated story through one automated pipeline.",
+      "Dataset:": "Real-time user-uploaded images via web app.",
+      "Architecture:": "Azure Computer Vision + Hugging Face Transformers + Azure Translator, modular multi-stage workflow.",
+      "Metrics:": "Real-time, multilingual end-to-end generation."
+    },
+    "image": "assets/optimized/ai-vision-pipeline.webp",
+    "alt": "AI Vision Pipeline demo thumbnail",
+    "repo": "https://github.com/NsElgezawy/AI-Vision-Pipeline",
+    "video": "8WcWmKlBSo4",
+    "gallery": [
+      [
+        "https://raw.githubusercontent.com/NsElgezawy/AI-Vision-Pipeline/HEAD/assets/app_diagram.png",
+        "AI Vision Pipeline"
+      ]
+    ]
+  },
+  "gestures": {
+    "year": "2025",
+    "flow": "Camera / Landmarks / Volume + brightness",
+    "note": "Holding a gesture across frames can repeat a command. The action delay limits repeated changes while the on-screen bars show the current settings.",
+    "title": "Hand Gesture System Control",
+    "category": "cv",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "MediaPipe"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Enable touchless computer interaction through hand gestures.",
+      "Dataset:": "Live webcam feed, 21-point hand landmark detection.",
+      "Architecture:": "MediaPipe landmark tracking + OpenCV gesture mapping.",
+      "Metrics:": "10 real-time gesture-based commands."
+    },
+    "image": "assets/optimized/hand-gesture-control.webp",
+    "alt": "Hand Gesture System Control demo thumbnail",
+    "repo": "https://github.com/NsElgezawy/system_control_using_hand_gesture_detection",
+    "video": "BtfRSgybSLs"
+  },
+  "news": {
+    "year": "2026",
+    "flow": "Article / Category / Summary",
+    "note": "Topic classification and credibility are separate decisions. The categorization score measures how well the topic was assigned. It cannot establish whether the article is true.",
+    "title": "AI News Intelligence System",
+    "category": "nlp,ml",
+    "tags": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Classify, verify, and summarize news at scale, including fake-news detection.",
+      "Dataset:": "200,000+ news articles across 15 categories.",
+      "Architecture:": "DistilBERT for topics, DeBERTa NLI for credibility signals and DistilBART for summaries.",
+      "Metrics:": "84% F1-score on multi-class categorization."
+    },
+    "image": "assets/optimized/ai-news-intelligence.webp",
+    "alt": "AI News Intelligence System demo thumbnail",
+    "repo": "https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization",
+    "video": "DdLCFc6UpP0",
+    "chart": {
+      "Topic F1": 84
+    }
+  },
+  "goalnet": {
+    "year": "2026",
+    "flow": "Grid / DQN / Goal rate",
+    "note": "The PyGame viewer replays policies from saved checkpoints. Watching a replay alongside goal rates helps distinguish a successful shot from coordinated passing.",
+    "title": "GoalNet-RL: Multi-Agent Football RL",
+    "category": "rl",
+    "tags": [
+      "Python",
+      "PyTorch",
+      "Deep Q-Networks",
+      "Multi-Agent"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Train cooperative multi-agent football strategies with reinforcement learning.",
+      "Dataset:": "Custom 20×20 grid-based simulated environment.",
+      "Architecture:": "DQN, Double DQN, and Dueling DQN across a 4-stage curriculum (24 checkpoints).",
+      "Metrics:": "Up to 74% goal rate with emergent cooperative gameplay."
+    },
+    "image": "assets/optimized/goalnet-rl.webp",
+    "alt": "GoalNet-RL Multi-Agent Football RL demo thumbnail",
+    "repo": "https://github.com/NsElgezawy/GoalNet-RL",
+    "video": "zNyJIAc7bDc",
+    "chart": {
+      "Peak goal rate": 74
+    }
+  },
+  "credibility": {
+    "year": "2026",
+    "flow": "Statement / Graph / Evidence",
+    "note": "The research question is which statements conflict and why. A contradiction can flag a passage for review without establishing deception.",
+    "title": "Explainable Credibility & Contradiction Detection",
+    "category": "nlp",
+    "tags": [
+      "NLP",
+      "Knowledge Graphs",
+      "GNN",
+      "XAI"
+    ],
+    "status": "In Progress",
+    "details": {
+      "Problem:": "Detect linguistic inconsistencies and credibility signals in criminal interrogation statements.",
+      "Dataset:": "Columbia-SRI-Colorado Corpus, LIAR Dataset, Deceptive Opinion Spam Corpus.",
+      "Architecture:": "NLP + Knowledge Graphs + Graph Neural Networks with Explainable AI (XAI) layers.",
+      "Status:": "Graduation project — Stage 1 in progress (dataset collection & analysis)."
+    },
+    "image": "assets/optimized/credibility-detection.webp",
+    "alt": "Explainable Credibility and Contradiction Detection thumbnail",
+    "repo": "https://github.com/NsElgezawy/CredibilityGraphAI"
+  },
+  "processing": {
+    "year": "2025",
+    "flow": "Input / Filter / Enhanced image",
+    "note": "A fair visual comparison keeps the image and crop fixed. Inspect edges and flat regions together to see whether sharpening adds noise.",
+    "title": "Digital Image Processing Suite",
+    "category": "cv",
+    "tags": [
+      "OpenCV",
+      "Image Enhancement"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Advanced image processing app with multiple filters and enhancement effects.",
+      "Approach:": "Drag an image into the desktop app, apply a filter and compare the original and processed versions side by side."
+    },
+    "image": "assets/optimized/image-processing-suite.webp",
+    "alt": "Digital Image Processing Suite thumbnail",
+    "repo": "https://github.com/Mohamedashraf2005/ImageProcessing"
+  },
+  "support": {
+    "year": "2026",
+    "flow": "Complaint / FAISS / Cited draft",
+    "note": "The warranty passage ranked sixth with a three-result cutoff. An intent map recovered it for the policy agent. A reviewer still approves the draft before it reaches a customer.",
+    "title": "Smart Customer Support — Multi-Agent",
+    "category": "nlp,ml",
+    "tags": [
+      "Python",
+      "RAG",
+      "FAISS",
+      "Multi-Agent",
+      "NLP"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Customer complaints need traceable, evidence-based replies grounded in official policy, not free-form guesses.",
+      "Architecture:": "Policy PDF extraction & chunking, bge-m3 embeddings with a FAISS index, citation-backed retrieval, and a five-agent pipeline with guardrails and human-approval routing.",
+      "Status:": "Development evaluation passed 7 English cases and 2 Arabic checks."
+    },
+    "repo": "https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent",
+    "chart": {
+      "Retrieval": 6,
+      "English cases": 7
+    },
+    "scale": 7
+  },
+  "claimgraph": {
+    "year": "2026",
+    "flow": "Arabic post / BERT + Ridge / MAE 0.1495",
+    "note": "The target is a distribution across positive, neutral and negative replies. Grouping posts that share normalized replies keeps duplicated language out of competing splits.",
+    "article": [
+      "Why Arabic replies belong in the same split",
+      "Two posts can have different wording and still share the same reply. Splitting by post ID alone lets that reply appear in both training and evaluation.",
+      "In the ExaASC pilot, 340 source posts reduce to 335 distinct texts. Normalizing replies exposes another connection. If two posts share a reply, assign them to the same group. If a third post connects to either one, keep all three together.",
+      "M1 predicts the proportions of positive, neutral and negative replies. A baseline that always predicts the training average scored 0.1999 mean absolute error on the test set. Arabic BERT with Ridge reduced it to 0.1495, a 25.2% reduction.",
+      "That comparison measures sentiment proportions. It says nothing about the realism of generated replies. Those need their own evaluation."
+    ],
+    "title": "Arabic ClaimGraph",
+    "category": "nlp,ml",
+    "tags": [
+      "Python",
+      "Arabic NLP",
+      "BERT",
+      "Ridge"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Predict the sentiment distribution of replies to an Arabic post.",
+      "Dataset:": "ExaASC pilot, 340 original posts grouped to prevent reply leakage.",
+      "Status:": "M1 test MAE 0.1495 with Arabic BERT + Ridge, down from 0.1999."
+    },
+    "repo": "https://github.com/NsElgezawy/Arabic-ClaimGraph",
+    "chart": {
+      "Baseline MAE": 0.1999,
+      "M1 MAE": 0.1495
+    },
+    "gallery": [
+      [
+        "https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/M1/figures/model_comparison.png",
+        "M1 model comparison"
+      ],
+      [
+        "https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/figures/emotion_detection/emotion_detection_overview.png",
+        "Emotion detection overview"
+      ]
+    ],
+    "discussion": 1
+  },
+  "pcb": {
+    "year": "2026",
+    "flow": "SURF / Candidates / F1 96.08%",
+    "note": "Tightening the IoU threshold from 0.30 to 0.50 lowers validation detection F1 to 94.23%. The selected checkpoint preserves end-to-end detection performance even though fine-tuning improved crop classification.",
+    "article": [
+      "What does a PCB detection score actually count?",
+      "Imagine a detector draws a box around a defect but names the wrong defect type. A class-agnostic detector gets credit for the location. A classifier should lose credit for the label.",
+      "Intersection over union measures the overlap of the predicted and reference boxes divided by their combined area. Raising the minimum overlap from 0.30 to 0.50 reduced validation detection F1 from 96.08% to 94.23%.",
+      "For boxes matched at 0.30, classification Macro-F1 was 90.24%. That score averages the class scores and excludes unmatched boxes. Subtracting it from detection F1 would mix two different populations.",
+      "This distinction affected checkpoint selection. Fine-tuning improved the crop classifier but lowered fixed-threshold detection F1 across the pipeline. The original checkpoint stayed in use."
+    ],
+    "title": "PCB Defect Detection CV",
+    "category": "cv,ml",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "PyTorch",
+      "Computer Vision"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Detect and classify manufacturing defects on printed circuit boards.",
+      "Architecture:": "SURF template registration, morphological candidate detection, CNN crop classification, and a validation-selected hybrid fusion policy.",
+      "Metrics:": "96.08% detection F1 @ IoU 0.30 on validation; 90.24% matched-box classification Macro-F1."
+    },
+    "repo": "https://github.com/NsElgezawy/PCB-Defect-Detection-CV",
+    "chart": {
+      "F1 · IoU 0.30": 96.08,
+      "F1 · IoU 0.50": 94.23
+    },
+    "discussion": 2
+  },
+  "creativeboard": {
+    "year": "2026",
+    "flow": "Overlay / Vector layers / SVG + PDF",
+    "note": "The click-through overlay lets input reach the application underneath. The separate vector canvas keeps strokes editable before export.",
+    "title": "CreativeBoard",
+    "category": "desktop",
+    "tags": [
+      "Python",
+      "PySide6",
+      "Qt 6",
+      "Desktop App"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Screenshots are not enough when explaining an idea live — you need to draw over anything on screen.",
+      "Approach:": "Local-first Windows app: transparent click-through overlay with pen/highlighter/laser tools, plus a layered vector canvas with undo/redo and PNG/SVG/PDF export. Fully offline, no account or telemetry.",
+      "Metrics:": "188 automated tests; packaged Windows executable with CI releases."
+    },
+    "repo": "https://github.com/NsElgezawy/CreativeBoard",
+    "gallery": [
+      [
+        "https://raw.githubusercontent.com/NsElgezawy/CreativeBoard/HEAD/docs/screenshots/overlay-mode.png",
+        "Overlay mode"
+      ],
+      [
+        "https://raw.githubusercontent.com/NsElgezawy/CreativeBoard/HEAD/docs/screenshots/canvas-mode.png",
+        "Canvas mode"
+      ]
+    ]
+  },
+  "histology": {
+    "year": "2025",
+    "flow": "Tissue / Ensemble / Grad-CAM",
+    "note": "Soft voting combines class probabilities across models. Heatmaps show where the network responded. Uncertainty and out-of-distribution checks help identify inputs that deserve closer inspection.",
+    "title": "Lung & Colon Cancer Classification",
+    "category": "cv,ml",
+    "tags": [
+      "Python",
+      "PyTorch",
+      "Flask",
+      "Grad-CAM"
+    ],
+    "status": "Complete",
+    "details": {
+      "Problem:": "Classify lung and colon histopathology tissue types with explainable, uncertainty-aware predictions.",
+      "Dataset:": "25,000 histopathology images, five tissue classes.",
+      "Architecture:": "Custom CNN, VGG16, ResNet50, and ViT with a soft-voting ensemble, Grad-CAM explainability, out-of-distribution detection, and MC-Dropout uncertainty."
+    },
+    "repo": "https://github.com/NsElgezawy/MultiModel-LungCancerDetection-API"
+  },
+  "qalam": {
+    "year": "",
+    "flow": "Ink / 7 signals / BLE / Desktop",
+    "note": "The next step is to assemble the pen and collect real handwriting. The team plans to train on English first and evaluate word error rate on unseen writers. Arabic support is planned. The animation illustrates the design. Recognition accuracy has yet to be measured.",
+    "title": "QALAM — Smart Pen",
+    "category": "hardware",
+    "tags": [
+      "Embedded",
+      "BLE",
+      "IMU",
+      "Hardware"
+    ],
+    "status": "In Progress",
+    "details": {
+      "Problem:": "Digitize handwriting without giving up real ink on ordinary paper.",
+      "My role:": "I lead the QALAM team. My planned technical work includes handwriting recognition modeling and selected parts of the pen hardware.",
+      "Architecture:": "The XIAO nRF52840 Sense records three axes each of acceleration and rotation. An FSR 400 Short senses tip pressure. The pen sends all seven channels over BLE at about 104 samples per second.",
+      "Status:": "Team project · December 2026. Mechanical design complete. The firmware, recorder and desktop app were tested with simulated signals. All 49 desktop tests passed on Linux."
+    },
+    "site": "https://qalam-pen.pages.dev/",
+    "gallery": [
+      [
+        "https://qalam-pen.pages.dev/img/inside-front.jpg",
+        "QALAM internal design"
+      ],
+      [
+        "https://qalam-pen.pages.dev/img/app-section.webp",
+        "Desktop application preview"
+      ]
+    ]
+  }
+}

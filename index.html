@@ -48,12 +48,6 @@
 <!-- Theme Transition Overlay (Creative Mode fade) -->
 <div id="theme-transition-overlay"></div>
 
-<!-- Loading Screen -->
-<div id="loader">
-<div class="loader-ring"></div>
-<span class="loader-text">Initializing Portfolio</span>
-</div>
-
 <!-- Navigation -->
 <nav class="fixed top-0 w-full nav-glass z-50">
 <div class="nav-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -80,15 +74,16 @@
 <a href="#now" class="text-muted hover:text-[var(--primary)] transition-colors">Now</a>
 <a href="#about" class="text-muted hover:text-[var(--primary)] transition-colors">About</a>
 <a href="#education" class="text-muted hover:text-[var(--primary)] transition-colors">Education</a>
-<a href="#experience" class="text-muted hover:text-[var(--primary)] transition-colors">Experience</a>
 <a href="#skills" class="text-muted hover:text-[var(--primary)] transition-colors">Skills</a>
+<a href="#experience" class="text-muted hover:text-[var(--primary)] transition-colors">Experience</a>
 <a href="#projects" class="text-muted hover:text-[var(--primary)] transition-colors">Projects</a>
+<a href="#blog" class="text-muted">Blog</a>
 <a href="#certifications" class="text-muted hover:text-[var(--primary)] transition-colors">Certifications</a>
 <a href="#contact" class="text-muted hover:text-[var(--primary)] transition-colors">Contact</a>
 </div>
 <div class="nav-actions flex items-center space-x-2">
-<a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link hidden lg:inline-flex btn-primary !py-2 !px-4 text-sm">
-<i class="fas fa-download mr-2" aria-hidden="true"></i> Resume
+<a href="assets/Anas%27%20Resume.pdf" target="_blank" rel="noopener" class="resume-download-link hidden lg:inline-flex btn-primary !py-2 !px-4 text-sm">
+<i class="fas fa-file-pdf mr-2" aria-hidden="true"></i> Resume
 </a>
 <button id="lang-toggle" class="h-11 min-w-11 px-2.5 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors font-semibold text-sm" aria-label="Switch to Arabic" title="Switch to Arabic"><span id="lang-toggle-label">عربي</span></button>
 <button id="theme-toggle" class="w-11 h-11 rounded-lg flex items-center justify-center border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--primary)] transition-colors" aria-label="Toggle theme">
@@ -139,13 +134,14 @@
 <a href="#now" class="text-muted hover:text-[var(--primary)] transition-colors">Now</a>
 <a href="#about" class="text-muted hover:text-[var(--primary)] transition-colors">About</a>
 <a href="#education" class="text-muted hover:text-[var(--primary)] transition-colors">Education</a>
-<a href="#experience" class="text-muted hover:text-[var(--primary)] transition-colors">Experience</a>
 <a href="#skills" class="text-muted hover:text-[var(--primary)] transition-colors">Skills</a>
+<a href="#experience" class="text-muted hover:text-[var(--primary)] transition-colors">Experience</a>
 <a href="#projects" class="text-muted hover:text-[var(--primary)] transition-colors">Projects</a>
+<a href="#blog" class="text-muted">Blog</a>
 <a href="#certifications" class="text-muted hover:text-[var(--primary)] transition-colors">Certifications</a>
 <a href="#contact" class="text-muted hover:text-[var(--primary)] transition-colors">Contact</a>
-<a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link lg:hidden btn-primary text-sm justify-center">
-<i class="fas fa-download mr-2" aria-hidden="true"></i> Download Resume
+<a href="assets/Anas%27%20Resume.pdf" target="_blank" rel="noopener" class="resume-download-link lg:hidden btn-primary text-sm justify-center">
+<i class="fas fa-file-pdf mr-2" aria-hidden="true"></i> Preview Resume
 </a>
 </div>
 </div>
@@ -175,17 +171,19 @@ AI engineer and final-year Artificial Intelligence student specializing in Natur
 Computer Vision, with hands-on experience turning research into deployed, real-world applications.
 </p>
 <div class="flex flex-col sm:flex-row gap-4 justify-center mb-14">
+<a href="recruiter.html" class="btn-outline">Recruiter Mode</a>
 <a href="#projects" class="btn-primary">
 <i class="fas fa-diagram-project mr-2" aria-hidden="true"></i> View Projects
 </a>
-<a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link btn-outline">
-<i class="fas fa-download mr-2" aria-hidden="true"></i> Download Resume
+<a href="assets/Anas%27%20Resume.pdf" target="_blank" rel="noopener" class="resume-download-link btn-outline">
+<i class="fas fa-file-pdf mr-2" aria-hidden="true"></i> Preview Resume
 </a>
 <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="btn-outline">
 <i class="fab fa-github mr-2" aria-hidden="true"></i> View GitHub Profile
 </a>
 </div>
 
+<div class="quick"><button data-palette>Ctrl + K</button><a href="#blog">Technical Blog</a><a href="assets/Anas%27%20Resume.pdf" download>Download Resume</a></div>
 <!-- Quick Stats -->
 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto glass rounded-2xl py-6 px-4">
 <div>
@@ -227,7 +225,7 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 <span class="now-icon"><i class="fas fa-pen-nib" aria-hidden="true"></i></span>
 <div>
 <h3 class="font-semibold mb-1">Building QALAM</h3>
-<p class="text-sm text-muted leading-relaxed">A smart pen that writes with real ink on ordinary paper and digitizes handwriting over BLE, built around a Seeed XIAO nRF52840 with an integrated IMU and an FSR 402 pressure sensor.</p>
+<p class="text-sm text-muted leading-relaxed">Our team is building a pen that captures motion and pressure on ordinary paper. We tested the desktop app with simulated signals.</p>
 </div>
 </li>
 <li class="now-item">
@@ -255,7 +253,7 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 <span class="now-icon"><i class="fas fa-door-open" aria-hidden="true"></i></span>
 <div>
 <h3 class="font-semibold mb-1">Open To</h3>
-<p class="text-sm text-muted leading-relaxed">AI internships, research collaboration, and interesting problems. <a href="#contact" class="now-contact-link">Get in touch</a></p>
+<p class="text-sm text-muted leading-relaxed">Open to internships, full-time roles and freelance projects, including remote work. <a href="#contact" class="now-contact-link">Get in touch</a></p>
 </div>
 </li>
 </ul>
@@ -713,7 +711,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <div class="section-divider mx-auto"></div>
 </div>
 
-<!-- Search + Filter -->
+<div class="quick" id="facets"></div>
 <div class="flex flex-col md:flex-row gap-4 justify-between items-center mb-10 fade-in">
 <div class="relative w-full md:w-80">
 <i class="fas fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-muted" aria-hidden="true"></i>
@@ -726,323 +724,192 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <button class="filter-btn btn-ghost" data-filter="cv" aria-pressed="false">Computer Vision</button>
 <button class="filter-btn btn-ghost" data-filter="rl" aria-pressed="false">Reinforcement Learning</button>
 <button class="filter-btn btn-ghost" data-filter="ml" aria-pressed="false">ML Pipelines</button>
+<button class="filter-btn btn-ghost" data-filter="hardware">Hardware</button><button class="filter-btn btn-ghost" data-filter="desktop">Desktop</button>
 </div>
 </div>
 
 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-<!-- Land Type Classification -->
-<div class="project-card fade-in" data-category="cv,ml">
-<div class="video-thumb" data-youtube-id="TJZ4OyyqDVA" role="button" tabindex="0" aria-label="Play project demo video">
-<img src="assets/optimized/land-type-classification.webp" alt="Land Type Classification Sentinel-2 demo thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
-<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Land Type Classification (Sentinel-2)</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify terrain types from satellite imagery for environmental monitoring.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> EuroSAT Sentinel-2, 27,000+ image samples, 10 land-cover classes.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> CNN-based deep learning classifier with image preprocessing pipeline.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Metrics:</span> 92% accuracy &middot; 89% F1-score.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">Remote Sensing</span><span class="tag-pill">Deep Learning</span><span class="tag-pill">Computer Vision</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/Land-Type-Classification-Sentinel-2-" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-<a href="https://youtu.be/TJZ4OyyqDVA" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
-</div>
-</div>
-</div>
-
-<!-- AI Vision Pipeline -->
-<div class="project-card fade-in" data-category="cv,nlp,ml">
-<div class="video-thumb" data-youtube-id="8WcWmKlBSo4" role="button" tabindex="0" aria-label="Play project demo video">
-<img src="assets/optimized/ai-vision-pipeline.webp" alt="AI Vision Pipeline demo thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
-<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">AI-Vision-Pipeline</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Turn an image into a translated story through one automated pipeline.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Real-time user-uploaded images via web app.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Azure Computer Vision + Hugging Face Transformers + Azure Translator, modular multi-stage workflow.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Metrics:</span> Real-time, multilingual end-to-end generation.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">Computer Vision</span><span class="tag-pill">Gradio</span><span class="tag-pill">Azure</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/AI-Vision-Pipeline" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-<a href="https://youtu.be/8WcWmKlBSo4" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
-</div>
-</div>
-</div>
-
-<!-- Hand Gesture Control -->
-<div class="project-card fade-in" data-category="cv">
-<div class="video-thumb" data-youtube-id="BtfRSgybSLs" role="button" tabindex="0" aria-label="Play project demo video">
-<img src="assets/optimized/hand-gesture-control.webp" alt="Hand Gesture System Control demo thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
-<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Hand Gesture System Control</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Enable touchless computer interaction through hand gestures.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Live webcam feed, 21-point hand landmark detection.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> MediaPipe landmark tracking + OpenCV gesture mapping.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Metrics:</span> 10 real-time gesture-based commands.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">MediaPipe</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/system_control_using_hand_gesture_detection" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-<a href="https://youtu.be/BtfRSgybSLs" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
-</div>
-</div>
-</div>
-
-<!-- AI News Intelligence -->
-<div class="project-card fade-in" data-category="nlp,ml">
-<div class="video-thumb" data-youtube-id="DdLCFc6UpP0" role="button" tabindex="0" aria-label="Play project demo video">
-<img src="assets/optimized/ai-news-intelligence.webp" alt="AI News Intelligence System demo thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
-<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">AI News Intelligence System</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify, verify, and summarize news at scale, including fake-news detection.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> 200,000+ news articles across 15 categories.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Ensemble of DistilBERT + RoBERTa with an LLM-based verification stage.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Metrics:</span> 84% F1-score on multi-class categorization.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">NLP</span><span class="tag-pill">Transformers</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-<a href="https://youtu.be/DdLCFc6UpP0" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
-</div>
-</div>
-</div>
-
-<!-- GoalNet-RL -->
-<div class="project-card fade-in" data-category="rl">
-<div class="video-thumb" data-youtube-id="zNyJIAc7bDc" role="button" tabindex="0" aria-label="Play project demo video">
-<img src="assets/optimized/goalnet-rl.webp" alt="GoalNet-RL Multi-Agent Football RL demo thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-<span class="play-button"><i class="fas fa-play ml-0.5" aria-hidden="true"></i></span>
-<span class="video-badge"><i class="fab fa-youtube" aria-hidden="true"></i> Watch Demo</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">GoalNet-RL: Multi-Agent Football RL</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Train cooperative multi-agent football strategies with reinforcement learning.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Custom 20&times;20 grid-based simulated environment.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> DQN, Double DQN, and Dueling DQN across a 4-stage curriculum (24 checkpoints).</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Metrics:</span> Up to 74% goal rate with emergent cooperative gameplay.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Deep Q-Networks</span><span class="tag-pill">Multi-Agent</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/GoalNet-RL" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-<a href="https://youtu.be/zNyJIAc7bDc" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-youtube mr-2" aria-hidden="true"></i>Watch on YouTube</a>
-</div>
-</div>
-</div>
-
-<!-- Explainable Credibility & Contradiction Detection (graduation project, in progress) -->
-<div class="project-card fade-in" data-category="nlp">
-<div class="thumb-only">
-<img src="assets/optimized/credibility-detection.webp" alt="Explainable Credibility and Contradiction Detection thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Explainable Credibility &amp; Contradiction Detection</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Detect linguistic inconsistencies and credibility signals in criminal interrogation statements.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Columbia-SRI-Colorado Corpus, LIAR Dataset, Deceptive Opinion Spam Corpus.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> NLP + Knowledge Graphs + Graph Neural Networks with Explainable AI (XAI) layers.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Status:</span> Graduation project &mdash; Stage 1 in progress (dataset collection &amp; analysis).</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">GNN</span><span class="tag-pill">XAI</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/CredibilityGraphAI" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-</div>
-</div>
-</div>
-
-<!-- Deep Clustering -->
-<div class="project-card fade-in" data-category="ml">
-<div class="thumb-only">
-<img src="assets/optimized/deep-clustering.webp" alt="Deep Clustering DEC IDEC thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Deep Clustering (DEC / IDEC)</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Explore unsupervised representation learning for clustering high-dimensional data.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Approach:</span> Deep Embedded Clustering (DEC) and Improved DEC using autoencoders.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Autoencoders</span><span class="tag-pill">Unsupervised Learning</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
-</div>
-</div>
-</div>
-
-<!-- VizionaryML -->
-<div class="project-card fade-in" data-category="ml">
-<div class="thumb-only">
-<img src="assets/optimized/vizionaryml.webp" alt="VizionaryML thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">VizionaryML</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> An end-to-end ML pipeline with automated training and evaluation.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Approach:</span> Configurable pipeline covering preprocessing through model evaluation.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">ML Pipeline</span><span class="tag-pill">Automation</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
-</div>
-</div>
-</div>
-
-<!-- Digital Image Processing Suite -->
-<div class="project-card fade-in" data-category="cv">
-<div class="thumb-only">
-<img src="assets/optimized/image-processing-suite.webp" alt="Digital Image Processing Suite thumbnail" loading="lazy" decoding="async">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Digital Image Processing Suite</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Advanced image processing app with multiple filters and enhancement effects.</p>
-<p class="text-sm text-muted mb-4"><span class="font-semibold text-heading">Approach:</span> Classical and deep-learning-based image enhancement techniques.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">OpenCV</span><span class="tag-pill">Image Enhancement</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
-</div>
-</div>
-</div>
-
-<div class="project-card fade-in" data-category="nlp,ml">
+<!-- cards -->
+<div class="project-card fade-in" id="claimgraph" data-featured data-category="nlp,ml" data-status="Complete" data-year="2026" data-tech="Python|Arabic NLP|BERT|Ridge">
 <div class="thumb-only project-thumb-fallback">
-<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Smart Customer Support — Multi-Agent</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Customer complaints need traceable, evidence-based replies grounded in official policy, not free-form guesses.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Policy PDF extraction &amp; chunking, bge-m3 embeddings with a FAISS index, citation-backed retrieval, and a five-agent pipeline with guardrails and human-approval routing.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Data preparation and retrieval complete; agent integration built, interface and evaluation in progress.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">RAG</span><span class="tag-pill">FAISS</span><span class="tag-pill">Multi-Agent</span><span class="tag-pill">NLP</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-</div>
-</div>
-</div>
-
-<div class="project-card fade-in" data-category="nlp,ml">
-<div class="thumb-only project-thumb-fallback">
-<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
+<div class="frames" data-frames="https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/M1/figures/model_comparison.png|https://raw.githubusercontent.com/NsElgezawy/Arabic-ClaimGraph/HEAD/reports/figures/emotion_detection/emotion_detection_overview.png" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><div class="plot"><div>Baseline MAE · 0.1999<i style="width:19.99%"></i></div><div>M1 MAE · 0.1495<i style="width:14.95%"></i></div></div></div>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">Arabic ClaimGraph</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Extract claims and build claim graphs from Arabic online discussions without manual annotation.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> ExaASC-derived Twitter data: 6,826 replies across 340 main posts with support / deny / comment labels.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Preprocessing complete — audited, cleaned, leakage-checked grouped splits, 66/66 validation checks passed. Claim extraction and graph construction planned.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">Arabic NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">Data Pipeline</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/Arabic-ClaimGraph" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Predict the sentiment distribution of replies to an Arabic post.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> ExaASC pilot, 340 original posts grouped to prevent reply leakage.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> M1 test MAE 0.1495 with Arabic BERT + Ridge, down from 0.1999.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">Arabic NLP</span><span class="tag-pill">BERT</span><span class="tag-pill">Ridge</span></div>
+<div class="case-links"><a class="case" href="project-claimgraph.html">Case study</a><a href="https://github.com/NsElgezawy/Arabic-ClaimGraph" target="_blank" rel="noopener">Repository</a></div>
 </div>
 </div>
-</div>
-
-<div class="project-card fade-in" data-category="cv,ml">
+<div class="project-card fade-in" id="pcb" data-featured data-category="cv,ml" data-status="Complete" data-year="2026" data-tech="Python|OpenCV|PyTorch|Computer Vision">
 <div class="thumb-only project-thumb-fallback">
+
 <span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><div class="plot"><div>F1 · IoU 0.30 · 96.08%<i style="width:96.08%"></i></div><div>F1 · IoU 0.50 · 94.23%<i style="width:94.23%"></i></div></div></div>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">PCB Defect Detection CV</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Detect and classify manufacturing defects on printed circuit boards.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> SURF template registration, morphological candidate detection, CNN crop classification, and a validation-selected hybrid fusion policy.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 96.08% detection F1 @ IoU 0.30 on validation; 90.24% matched-box classification Macro-F1.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Computer Vision</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/PCB-Defect-Detection-CV" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Detect and classify manufacturing defects on printed circuit boards.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> SURF template registration, morphological candidate detection, CNN crop classification, and a validation-selected hybrid fusion policy.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 96.08% detection F1 @ IoU 0.30 on validation; 90.24% matched-box classification Macro-F1.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Computer Vision</span></div>
+<div class="case-links"><a class="case" href="project-pcb.html">Case study</a><a href="https://github.com/NsElgezawy/PCB-Defect-Detection-CV" target="_blank" rel="noopener">Repository</a></div>
 </div>
 </div>
-</div>
-
-<div class="project-card fade-in" data-category="ml">
+<div class="project-card fade-in" id="qalam" data-featured data-category="hardware" data-status="In Progress" data-year="" data-tech="Embedded|BLE|IMU|Hardware">
 <div class="thumb-only project-thumb-fallback">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">CreativeBoard</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Screenshots are not enough when explaining an idea live — you need to draw over anything on screen.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Approach:</span> Local-first Windows app: transparent click-through overlay with pen/highlighter/laser tools, plus a layered vector canvas with undo/redo and PNG/SVG/PDF export. Fully offline, no account or telemetry.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 188 automated tests; packaged Windows executable with CI releases.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">PySide6</span><span class="tag-pill">Qt 6</span><span class="tag-pill">Desktop App</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/CreativeBoard" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-</div>
-</div>
-</div>
-
-<div class="project-card fade-in" data-category="cv,ml">
-<div class="thumb-only project-thumb-fallback">
-<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
-</div>
-<div class="p-6">
-<h3 class="text-xl font-bold mb-2">Lung &amp; Colon Cancer Classification</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify lung and colon histopathology tissue types with explainable, uncertainty-aware predictions.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> 25,000 histopathology images, five tissue classes.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Custom CNN, VGG16, ResNet50, and ViT with a soft-voting ensemble, Grad-CAM explainability, out-of-distribution detection, and MC-Dropout uncertainty.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Flask</span><span class="tag-pill">Grad-CAM</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy/MultiModel-LungCancerDetection-API" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>Repository</a>
-</div>
-</div>
-</div>
-
-<div class="project-card fade-in" data-category="ml,cv">
-<div class="thumb-only project-thumb-fallback">
+<div class="frames" data-frames="https://qalam-pen.pages.dev/img/inside-front.jpg|https://qalam-pen.pages.dev/img/app-section.webp" aria-hidden="true"></div>
 <span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
+<div class="preview" aria-hidden="true"><span>Ink</span><span>7 signals</span><span>BLE</span><span>Desktop</span></div>
 </div>
 <div class="p-6">
 <h3 class="text-xl font-bold mb-2">QALAM — Smart Pen</h3>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Digitize handwriting without giving up real ink on ordinary paper.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> A smart pen with a real-ink refill, Seeed XIAO nRF52840 with integrated IMU, FSR 402 pressure sensing, and BLE streaming for handwriting capture.</p>
-<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Hardware prototype in development.</p>
-<div class="flex flex-wrap mb-4">
-<span class="tag-pill">Embedded</span><span class="tag-pill">BLE</span><span class="tag-pill">IMU</span><span class="tag-pill">Hardware</span>
-</div>
-<div class="flex flex-wrap gap-4 text-sm font-semibold">
-<a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="inline-flex items-center text-[var(--primary)] hover:text-[var(--accent)]"><i class="fab fa-github mr-2" aria-hidden="true"></i>GitHub Profile</a>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Digitize handwriting without giving up real ink on ordinary paper.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">My role:</span> I lead the QALAM team. My planned technical work includes handwriting recognition modeling and selected parts of the pen hardware.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> The XIAO nRF52840 Sense records three axes each of acceleration and rotation. An FSR 400 Short senses tip pressure. The pen sends all seven channels over BLE at about 104 samples per second.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Team project · December 2026. Mechanical design complete. The firmware, recorder and desktop app were tested with simulated signals. All 49 desktop tests passed on Linux.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Embedded</span><span class="tag-pill">BLE</span><span class="tag-pill">IMU</span><span class="tag-pill">Hardware</span></div>
+<div class="case-links"><a class="case" href="project-qalam.html">Case study</a><a href="https://qalam-pen.pages.dev/" target="_blank" rel="noopener">Website</a></div>
 </div>
 </div>
+<div class="project-card fade-in" id="sentinel"  data-category="cv,ml" data-status="Complete" data-year="2025" data-tech="Python|Remote Sensing|Deep Learning|Computer Vision">
+<div class="video-thumb" data-youtube-id="TJZ4OyyqDVA" role="button" tabindex="0" aria-label="Play project demo video">
+<img loading="lazy" src="assets/optimized/land-type-classification.webp" alt="Land Type Classification Sentinel-2 demo thumbnail"><span class="play-button">▶</span><div class="frames" data-frames="https://i.ytimg.com/vi/TJZ4OyyqDVA/1.jpg|https://i.ytimg.com/vi/TJZ4OyyqDVA/2.jpg|https://i.ytimg.com/vi/TJZ4OyyqDVA/3.jpg" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><div class="plot"><div>Accuracy · 92%<i style="width:92.00%"></i></div><div>F1 · 89%<i style="width:89.00%"></i></div></div></div>
 </div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Land Type Classification (Sentinel-2)</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify terrain types from satellite imagery for environmental monitoring.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> EuroSAT Sentinel-2, 27,000+ image samples, 10 land-cover classes.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> CNN-based deep learning classifier with image preprocessing pipeline.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 92% accuracy · 89% F1-score.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">Remote Sensing</span><span class="tag-pill">Deep Learning</span><span class="tag-pill">Computer Vision</span></div>
+<div class="case-links"><a class="case" href="project-sentinel.html">Case study</a><a href="https://github.com/NsElgezawy/Land-Type-Classification-Sentinel-2-" target="_blank" rel="noopener">Repository</a><a href="https://youtu.be/TJZ4OyyqDVA" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="vision"  data-category="cv,nlp,ml" data-status="Complete" data-year="2025" data-tech="Python|Computer Vision|Gradio|Azure">
+<div class="video-thumb" data-youtube-id="8WcWmKlBSo4" role="button" tabindex="0" aria-label="Play project demo video">
+<img loading="lazy" src="assets/optimized/ai-vision-pipeline.webp" alt="AI Vision Pipeline demo thumbnail"><span class="play-button">▶</span><div class="frames" data-frames="https://i.ytimg.com/vi/8WcWmKlBSo4/1.jpg|https://i.ytimg.com/vi/8WcWmKlBSo4/2.jpg|https://i.ytimg.com/vi/8WcWmKlBSo4/3.jpg" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><span>Image</span><span>Caption</span><span>Story</span><span>Translation</span></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">AI-Vision-Pipeline</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Turn an image into a translated story through one automated pipeline.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Real-time user-uploaded images via web app.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Azure Computer Vision + Hugging Face Transformers + Azure Translator, modular multi-stage workflow.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> Real-time, multilingual end-to-end generation.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">Computer Vision</span><span class="tag-pill">Gradio</span><span class="tag-pill">Azure</span></div>
+<div class="case-links"><a class="case" href="project-vision.html">Case study</a><a href="https://github.com/NsElgezawy/AI-Vision-Pipeline" target="_blank" rel="noopener">Repository</a><a href="https://youtu.be/8WcWmKlBSo4" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="gestures"  data-category="cv" data-status="Complete" data-year="2025" data-tech="Python|OpenCV|MediaPipe">
+<div class="video-thumb" data-youtube-id="BtfRSgybSLs" role="button" tabindex="0" aria-label="Play project demo video">
+<img loading="lazy" src="assets/optimized/hand-gesture-control.webp" alt="Hand Gesture System Control demo thumbnail"><span class="play-button">▶</span><div class="frames" data-frames="https://i.ytimg.com/vi/BtfRSgybSLs/1.jpg|https://i.ytimg.com/vi/BtfRSgybSLs/2.jpg|https://i.ytimg.com/vi/BtfRSgybSLs/3.jpg" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><span>Camera</span><span>Landmarks</span><span>Volume + brightness</span></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Hand Gesture System Control</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Enable touchless computer interaction through hand gestures.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Live webcam feed, 21-point hand landmark detection.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> MediaPipe landmark tracking + OpenCV gesture mapping.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 10 real-time gesture-based commands.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">OpenCV</span><span class="tag-pill">MediaPipe</span></div>
+<div class="case-links"><a class="case" href="project-gestures.html">Case study</a><a href="https://github.com/NsElgezawy/system_control_using_hand_gesture_detection" target="_blank" rel="noopener">Repository</a><a href="https://youtu.be/BtfRSgybSLs" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="news"  data-category="nlp,ml" data-status="Complete" data-year="2026" data-tech="Python|NLP|Transformers">
+<div class="video-thumb" data-youtube-id="DdLCFc6UpP0" role="button" tabindex="0" aria-label="Play project demo video">
+<img loading="lazy" src="assets/optimized/ai-news-intelligence.webp" alt="AI News Intelligence System demo thumbnail"><span class="play-button">▶</span><div class="frames" data-frames="https://i.ytimg.com/vi/DdLCFc6UpP0/1.jpg|https://i.ytimg.com/vi/DdLCFc6UpP0/2.jpg|https://i.ytimg.com/vi/DdLCFc6UpP0/3.jpg" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><div class="plot"><div>Topic F1 · 84%<i style="width:84.00%"></i></div></div></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">AI News Intelligence System</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify, verify, and summarize news at scale, including fake-news detection.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> 200,000+ news articles across 15 categories.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> DistilBERT for topics, DeBERTa NLI for credibility signals and DistilBART for summaries.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 84% F1-score on multi-class categorization.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">NLP</span><span class="tag-pill">Transformers</span></div>
+<div class="case-links"><a class="case" href="project-news.html">Case study</a><a href="https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization" target="_blank" rel="noopener">Repository</a><a href="https://youtu.be/DdLCFc6UpP0" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="goalnet"  data-category="rl" data-status="Complete" data-year="2026" data-tech="Python|PyTorch|Deep Q-Networks|Multi-Agent">
+<div class="video-thumb" data-youtube-id="zNyJIAc7bDc" role="button" tabindex="0" aria-label="Play project demo video">
+<img loading="lazy" src="assets/optimized/goalnet-rl.webp" alt="GoalNet-RL Multi-Agent Football RL demo thumbnail"><span class="play-button">▶</span><div class="frames" data-frames="https://i.ytimg.com/vi/zNyJIAc7bDc/1.jpg|https://i.ytimg.com/vi/zNyJIAc7bDc/2.jpg|https://i.ytimg.com/vi/zNyJIAc7bDc/3.jpg" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><div class="plot"><div>Peak goal rate · 74%<i style="width:74.00%"></i></div></div></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">GoalNet-RL: Multi-Agent Football RL</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Train cooperative multi-agent football strategies with reinforcement learning.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Custom 20×20 grid-based simulated environment.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> DQN, Double DQN, and Dueling DQN across a 4-stage curriculum (24 checkpoints).</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> Up to 74% goal rate with emergent cooperative gameplay.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Deep Q-Networks</span><span class="tag-pill">Multi-Agent</span></div>
+<div class="case-links"><a class="case" href="project-goalnet.html">Case study</a><a href="https://github.com/NsElgezawy/GoalNet-RL" target="_blank" rel="noopener">Repository</a><a href="https://youtu.be/zNyJIAc7bDc" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="credibility"  data-category="nlp" data-status="In Progress" data-year="2026" data-tech="NLP|Knowledge Graphs|GNN|XAI">
+<div class="thumb-only">
+<img loading="lazy" src="assets/optimized/credibility-detection.webp" alt="Explainable Credibility and Contradiction Detection thumbnail">
+<span class="status-badge status-progress status-badge-float"><span class="status-dot"></span>In Progress</span>
+<div class="preview" aria-hidden="true"><span>Statement</span><span>Graph</span><span>Evidence</span></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Explainable Credibility &amp; Contradiction Detection</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Detect linguistic inconsistencies and credibility signals in criminal interrogation statements.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> Columbia-SRI-Colorado Corpus, LIAR Dataset, Deceptive Opinion Spam Corpus.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> NLP + Knowledge Graphs + Graph Neural Networks with Explainable AI (XAI) layers.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Graduation project — Stage 1 in progress (dataset collection &amp; analysis).</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">NLP</span><span class="tag-pill">Knowledge Graphs</span><span class="tag-pill">GNN</span><span class="tag-pill">XAI</span></div>
+<div class="case-links"><a class="case" href="project-credibility.html">Case study</a><a href="https://github.com/NsElgezawy/CredibilityGraphAI" target="_blank" rel="noopener">Repository</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="processing"  data-category="cv" data-status="Complete" data-year="2025" data-tech="OpenCV|Image Enhancement">
+<div class="thumb-only">
+<img loading="lazy" src="assets/optimized/image-processing-suite.webp" alt="Digital Image Processing Suite thumbnail">
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><span>Input</span><span>Filter</span><span>Enhanced image</span></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Digital Image Processing Suite</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Advanced image processing app with multiple filters and enhancement effects.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Approach:</span> Drag an image into the desktop app, apply a filter and compare the original and processed versions side by side.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">OpenCV</span><span class="tag-pill">Image Enhancement</span></div>
+<div class="case-links"><a class="case" href="project-processing.html">Case study</a><a href="https://github.com/Mohamedashraf2005/ImageProcessing" target="_blank" rel="noopener">Repository</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="support"  data-category="nlp,ml" data-status="Complete" data-year="2026" data-tech="Python|RAG|FAISS|Multi-Agent|NLP">
+<div class="thumb-only project-thumb-fallback">
 
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><div class="plot"><div>Retrieval · 6/7<i style="width:85.71%"></i></div><div>English cases · 7/7<i style="width:100.00%"></i></div></div></div>
 </div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Smart Customer Support — Multi-Agent</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Customer complaints need traceable, evidence-based replies grounded in official policy, not free-form guesses.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Policy PDF extraction &amp; chunking, bge-m3 embeddings with a FAISS index, citation-backed retrieval, and a five-agent pipeline with guardrails and human-approval routing.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Status:</span> Development evaluation passed 7 English cases and 2 Arabic checks.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">RAG</span><span class="tag-pill">FAISS</span><span class="tag-pill">Multi-Agent</span><span class="tag-pill">NLP</span></div>
+<div class="case-links"><a class="case" href="project-support.html">Case study</a><a href="https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent" target="_blank" rel="noopener">Repository</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="creativeboard"  data-category="desktop" data-status="Complete" data-year="2026" data-tech="Python|PySide6|Qt 6|Desktop App">
+<div class="thumb-only project-thumb-fallback">
+<div class="frames" data-frames="https://raw.githubusercontent.com/NsElgezawy/CreativeBoard/HEAD/docs/screenshots/overlay-mode.png|https://raw.githubusercontent.com/NsElgezawy/CreativeBoard/HEAD/docs/screenshots/canvas-mode.png" aria-hidden="true"></div>
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><span>Overlay</span><span>Vector layers</span><span>SVG + PDF</span></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">CreativeBoard</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Screenshots are not enough when explaining an idea live — you need to draw over anything on screen.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Approach:</span> Local-first Windows app: transparent click-through overlay with pen/highlighter/laser tools, plus a layered vector canvas with undo/redo and PNG/SVG/PDF export. Fully offline, no account or telemetry.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Metrics:</span> 188 automated tests; packaged Windows executable with CI releases.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">PySide6</span><span class="tag-pill">Qt 6</span><span class="tag-pill">Desktop App</span></div>
+<div class="case-links"><a class="case" href="project-creativeboard.html">Case study</a><a href="https://github.com/NsElgezawy/CreativeBoard" target="_blank" rel="noopener">Repository</a></div>
+</div>
+</div>
+<div class="project-card fade-in" id="histology"  data-category="cv,ml" data-status="Complete" data-year="2025" data-tech="Python|PyTorch|Flask|Grad-CAM">
+<div class="thumb-only project-thumb-fallback">
 
+<span class="status-badge status-complete status-badge-float"><span class="status-dot"></span>Complete</span>
+<div class="preview" aria-hidden="true"><span>Tissue</span><span>Ensemble</span><span>Grad-CAM</span></div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Lung &amp; Colon Cancer Classification</h3>
+<p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Problem:</span> Classify lung and colon histopathology tissue types with explainable, uncertainty-aware predictions.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Dataset:</span> 25,000 histopathology images, five tissue classes.</p><p class="text-sm text-muted mb-3"><span class="font-semibold text-heading">Architecture:</span> Custom CNN, VGG16, ResNet50, and ViT with a soft-voting ensemble, Grad-CAM explainability, out-of-distribution detection, and MC-Dropout uncertainty.</p>
+<div class="flex flex-wrap mb-4"><span class="tag-pill">Python</span><span class="tag-pill">PyTorch</span><span class="tag-pill">Flask</span><span class="tag-pill">Grad-CAM</span></div>
+<div class="case-links"><a class="case" href="project-histology.html">Case study</a><a href="https://github.com/NsElgezawy/MultiModel-LungCancerDetection-API" target="_blank" rel="noopener">Repository</a></div>
+</div>
+</div>
+<!-- end cards -->
+</div>
+<button class="btn-primary" id="expand">View all projects</button>
 <p id="no-results" class="text-center text-muted mt-10 hidden" role="status">No projects match your search.</p>
 </div>
 </section>
 
+<!-- posts -->
+<section id="blog" class="reading"><h2>Technical Blog</h2><a class="entry" href="note-claimgraph.html"><small>Arabic ClaimGraph</small><strong>Why Arabic replies belong in the same split</strong></a><a class="entry" href="note-pcb.html"><small>PCB Defect Detection CV</small><strong>What does a PCB detection score actually count?</strong></a></section>
+<!-- end posts -->
 <!-- Achievements & Recruiter Highlights Section -->
 <section class="py-20 bg-base">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1088,7 +955,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <div class="flex items-center"><i class="fas fa-certificate text-[var(--primary)] mr-2" aria-hidden="true"></i>10+ Technical Certifications</div>
 <div class="flex items-center"><i class="fas fa-graduation-cap text-[var(--primary)] mr-2" aria-hidden="true"></i>AI Student at Menoufia University</div>
 <div class="flex items-center"><i class="fas fa-brain text-[var(--primary)] mr-2" aria-hidden="true"></i>Focused on ML, NLP, and Computer Vision</div>
-<div class="flex items-center"><i class="fas fa-handshake text-[var(--primary)] mr-2" aria-hidden="true"></i>Open to Internships and Junior AI Roles</div>
+<div class="flex items-center"><i class="fas fa-handshake text-[var(--primary)] mr-2" aria-hidden="true"></i>Open to internships, full-time roles and freelance projects, including remote work.</div>
 </div>
 </div>
 
@@ -1200,6 +1067,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <h2 class="text-4xl md:text-5xl font-bold font-display mb-4">Let's Work Together</h2>
 <p class="text-xl mb-8 text-blue-100">Ready to bring your AI and data science projects to life?</p>
 <div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="btn-outline" data-copy>Copy email</button>
 <a href="mailto:nselgezawy@gmail.com" class="btn-primary">
 <i class="fas fa-envelope mr-2" aria-hidden="true"></i> Email Me
 </a>
@@ -1281,7 +1149,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <p class="font-semibold text-sm">+20 106 875 2980</p>
 </div>
 </a>
-<a href="assets/Anas%27%20Resume.pdf" download class="resume-download-link flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
+<a href="assets/Anas%27%20Resume.pdf" target="_blank" rel="noopener" class="resume-download-link flex items-center glass-dark p-4 rounded-xl hover:bg-white/20 transition-colors">
 <i class="fas fa-file-arrow-down text-2xl mr-4" aria-hidden="true"></i>
 <div>
 <p class="text-sm text-blue-100">Resume</p>
@@ -1303,18 +1171,20 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </footer>
 
 <!-- Video Modal -->
-<div id="video-modal" role="dialog" aria-modal="true" aria-label="Project demo video">
+<dialog id="video-modal" role="dialog" aria-modal="true" aria-label="Project demo video">
 <div class="video-modal-inner">
 <button type="button" class="video-modal-close" id="video-modal-close" aria-label="Close video"><i class="fas fa-xmark" aria-hidden="true"></i></button>
 <div class="video-modal-frame" id="video-modal-frame"></div>
 </div>
-</div>
+</dialog>
 
 <!-- Back to Top -->
 <button id="back-to-top" class="w-12 h-12 rounded-full text-white shadow-lg flex items-center justify-center" aria-label="Back to top">
 <i class="fas fa-arrow-up" aria-hidden="true"></i>
 </button>
 
+<script src="translations.js" defer></script>
+<script src="tools.js" defer></script>
 <script src="script.js" defer></script>
 <script data-goatcounter="https://nselgezawy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
