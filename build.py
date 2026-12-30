@@ -23,10 +23,12 @@ def page(name,title,category,body):
 <title>{escape(title)} · Anas El-Gezawy</title>
 <link rel="icon" href="assets/optimized/favicon-64.png">
 <link rel="canonical" href="{base}{name}">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Press+Start+2P&family=Merriweather:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="tailwind.css"><link rel="stylesheet" href="style.css">
 <script defer src="translations.js"></script><script defer src="tools.js"></script>
 <body class="reader"><main>
-<header><a href="index.html">Anas El-Gezawy</a><button data-palette>Ctrl + K</button><button id="language">عربي</button></header>
+<header><a href="index.html">Anas El-Gezawy</a><button data-palette>Ctrl + K</button><button id="theme-toggle" aria-label="Toggle theme"></button><button id="language">عربي</button></header>
 <p class="eyebrow">{category}</p><h1>{escape(title)}</h1>
 {body}
 <footer><a href="index.html#projects">Projects</a><a href="index.html#blog">Technical Blog</a><button data-share>Copy link</button></footer>

@@ -4,9 +4,27 @@
   const root = document.documentElement;
   const ar = () => root.lang === 'ar';
   const path = hash => (home ? '' : 'index.html') + hash;
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) {
+    const updateChrome = () => {
+      themeMeta.content = getComputedStyle(root).getPropertyValue('--background').trim();
+    };
+    new MutationObserver(updateChrome).observe(root,{attributes:true,attributeFilter:['class']});
+    updateChrome();
+  }
+  const themeButton = $('#theme-toggle');
+  const themeName = () => root.classList.contains('dark') ? 'dark' : 'light';
+  themeButton.setAttribute('aria-pressed', themeName() === 'dark');
+  themeButton.onclick = () => {
+    root.classList.toggle('dark');
+    const theme = themeName();
+    themeButton.setAttribute('aria-pressed', theme === 'dark');
+    try { localStorage.theme = theme; } catch {}
+    $('.giscus-frame')?.contentWindow.postMessage({giscus:{setConfig:{theme}}}, 'https://giscus.app');
+  };
   if (!home) {
     try {
-      root.classList.toggle('dark', localStorage.theme === 'dark' || (!localStorage.theme && matchMedia('(prefers-color-scheme:dark)').matches));
+
       if (localStorage.lang === 'ar') {
         root.lang = 'ar';
         root.dir = 'rtl';

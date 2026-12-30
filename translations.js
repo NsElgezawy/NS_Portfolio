@@ -376,3 +376,10 @@ Object.assign(AR_TEXT, {
   "Public comments":"التعليقات العامة",
   "Join the discussion on GitHub":"شارك في النقاش على GitHub"
 });
+
+Object.assign(AR_TEXT, {
+  "Anas Mohamed":"أنس محمد", "El-Gezawy":"الجيزاوي", "AI Engineer":"مهندس ذكاء اصطناعي",
+  "I build AI tools that help support teams answer customers, quality engineers spot manufacturing defects, and researchers analyze Arabic text.":"أبني أنظمة تساعد فرق الدعم على الرد على العملاء، ومهندسي الجودة على اكتشاف عيوب التصنيع، والباحثين على تحليل النصوص العربية.",
+  "Explore projects":"استكشف المشاريع", "View CV":"السيرة الذاتية",
+  "AI projects":"مشروع ذكاء اصطناعي", "Years learning AI":"سنوات تعلّم"
+});

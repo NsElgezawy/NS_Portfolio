@@ -3,10 +3,12 @@
 <title>What does a PCB detection score actually count? · Anas El-Gezawy</title>
 <link rel="icon" href="assets/optimized/favicon-64.png">
 <link rel="canonical" href="https://nselgezawy.github.io/NS_Portfolio/note-pcb.html">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Press+Start+2P&family=Merriweather:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="tailwind.css"><link rel="stylesheet" href="style.css">
 <script defer src="translations.js"></script><script defer src="tools.js"></script>
 <body class="reader"><main>
-<header><a href="index.html">Anas El-Gezawy</a><button data-palette>Ctrl + K</button><button id="language">عربي</button></header>
+<header><a href="index.html">Anas El-Gezawy</a><button data-palette>Ctrl + K</button><button id="theme-toggle" aria-label="Toggle theme"></button><button id="language">عربي</button></header>
 <p class="eyebrow">Technical Blog</p><h1>What does a PCB detection score actually count?</h1>
 <p>Imagine a detector draws a box around a defect but names the wrong defect type. A class-agnostic detector gets credit for the location. A classifier should lose credit for the label.</p><p>Intersection over union measures the overlap of the predicted and reference boxes divided by their combined area. Raising the minimum overlap from 0.30 to 0.50 reduced validation detection F1 from 96.08% to 94.23%.</p><p>For boxes matched at 0.30, classification Macro-F1 was 90.24%. That score averages the class scores and excludes unmatched boxes. Subtracting it from detection F1 would mix two different populations.</p><p>This distinction affected checkpoint selection. Fine-tuning improved the crop classifier but lowered fixed-threshold detection F1 across the pipeline. The original checkpoint stayed in use.</p><a class="entry" href="project-pcb.html">PCB Defect Detection CV</a><a href="index.html?feedback=pcb#contact">Send private feedback</a><section class="discussion">
 <h2>Public comments</h2>

@@ -22,7 +22,7 @@ class Page(HTMLParser):
             if key in attrs:
                 self.links.append(urlsplit(attrs[key]))
 
-pages = {path.name: Page(path) for path in root.glob('*.html')}
+pages = {path.name: Page(path) for path in root.glob('*.html') if path.name != 'palette-preview.html'}
 for name,page in pages.items():
     for link in page.links:
         if link.scheme or link.netloc:

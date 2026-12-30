@@ -11,23 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Theme Toggle ---------- */
-  const themeToggle = document.getElementById('theme-toggle');
   const html = document.documentElement;
-
-  if (store.get('theme') === 'dark') {
-    html.classList.add('dark');
-  } else if (!store.get('theme') &&
-             window.matchMedia('(prefers-color-scheme: dark)').matches) {
-    html.classList.add('dark');
-  }
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      html.classList.toggle('dark');
-      store.set('theme', html.classList.contains('dark') ? 'dark' : 'light');
-    });
-  }
 
   /* ---------- Mode Switcher (Professional / Creative / Research) ---------- */
   /* Only one special mode may be active at a time, selected from a single
@@ -217,8 +201,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const began = performance.now();
     function move(now) {
       const t = Math.max(0, Math.min(1, (now - began) / duration));
+      // Fonts can finish loading during a long jump. Align with the current section.
+      if (t === 1) {
+        target.scrollIntoView({behavior: 'instant', block: 'start'});
+        return;
+      }
       window.scrollTo(0, start + distance * (t * t * (3 - 2 * t)));
-      if (t < 1) scrollFrame = requestAnimationFrame(move);
+      scrollFrame = requestAnimationFrame(move);
     }
     scrollFrame = requestAnimationFrame(move);
   }
@@ -234,87 +223,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
-
-  /* ---------- Fade-in on Scroll ---------- */
-  const fadeObserverOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-  };
-
-  const fadeObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
-    });
-  }, fadeObserverOptions);
-
-  document.querySelectorAll('.fade-in').forEach(el => fadeObserver.observe(el));
-
-  /* ---------- Rotating Typing Animation ---------- */
-  const typingEl = document.getElementById('typing-text');
-  const typingWordsByLang = { en: ['Artificial Intelligence', 'Machine Learning', 'Natural Language Processing', 'Computer Vision'], ar: ["الذكاء الاصطناعي", "تعلم الآلة", "معالجة اللغة الطبيعية", "الرؤية الحاسوبية"] };
-  const typingWords = () => typingWordsByLang[document.documentElement.lang === 'ar' ? 'ar' : 'en'];
-
-  if (typingEl && reducedMotion) {
-    typingEl.textContent = typingWords()[0];
-  } else if (typingEl) {
-    let wordIndex = 0;
-    let charIndex = 0;
-    let deleting = false;
-
-    function typeLoop() {
-      const words = typingWords();
-      const currentWord = words[wordIndex % words.length];
-
-      if (!deleting) {
-        charIndex++;
-        typingEl.textContent = currentWord.slice(0, charIndex);
-        if (charIndex === currentWord.length) {
-          deleting = true;
-          setTimeout(typeLoop, 1400);
-          return;
-        }
-      } else {
-        charIndex--;
-        typingEl.textContent = currentWord.slice(0, charIndex);
-        if (charIndex === 0) {
-          deleting = false;
-          wordIndex = (wordIndex + 1) % typingWords().length;
-        }
-      }
-      setTimeout(typeLoop, deleting ? 45 : 90);
-    }
-
-    setTimeout(typeLoop, 700);
-  }
-
-  /* ---------- Animated Stat Counters ---------- */
-  const statEls = document.querySelectorAll('.stat-number[data-count]');
-
-  const countObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      const el = entry.target;
-      const target = parseInt(el.getAttribute('data-count'), 10);
-      const suffix = el.getAttribute('data-suffix') || '';
-      if (reducedMotion) { el.textContent = target + suffix; countObserver.unobserve(el); return; }
-      const duration = 1400;
-      const start = performance.now();
-
-      function step(now) {
-        const progress = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        el.textContent = Math.round(eased * target) + suffix;
-        if (progress < 1) requestAnimationFrame(step);
-      }
-
-      requestAnimationFrame(step);
-      countObserver.unobserve(el);
-    });
-  }, { threshold: 0.4 });
-
-  statEls.forEach(el => countObserver.observe(el));
 
   /* ---------- Project Filtering ---------- */
   const filterButtons = document.querySelectorAll('.filter-btn');
@@ -446,18 +354,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---------- Hero Parallax ---------- */
-  const hero = document.querySelector('#home');
-  if (hero && !reducedMotion && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    window.addEventListener('scroll', () => {
-      const scrolled = window.pageYOffset;
-      if (scrolled < window.innerHeight) {
-        hero.style.backgroundPositionY = `${scrolled * 0.4}px`;
-      }
-    }, { passive: true });
-  }
-
-
   /* ---------- Language Toggle (EN / AR with RTL) ---------- */
   /* Dictionary keyed by the exact English string; originals are kept in a
      WeakMap so switching back to English restores the page byte-for-byte.
@@ -475,7 +371,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!parent) return NodeFilter.FILTER_REJECT;
         const tag = parent.tagName;
         if (tag === 'SCRIPT' || tag === 'STYLE') return NodeFilter.FILTER_REJECT;
-        if (parent.id === 'typing-text' || parent.id === 'lang-toggle-label') return NodeFilter.FILTER_REJECT;
+        if (parent.id === 'lang-toggle-label') return NodeFilter.FILTER_REJECT;
         if (parent.closest && parent.closest('#lang-toggle')) return NodeFilter.FILTER_REJECT;
         return node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }

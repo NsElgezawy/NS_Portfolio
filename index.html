@@ -24,22 +24,19 @@
 <meta name="twitter:image" content="https://nselgezawy.github.io/NS_Portfolio/assets/profile.png">
 
 <link rel="icon" href="assets/optimized/favicon-64.png" type="image/png" sizes="64x64">
-<meta name="theme-color" content="#0F172A">
+<meta name="theme-color" content="#F7F5F2">
 <meta property="og:site_name" content="Anas Mohamed El-Gezawy — Portfolio">
 <meta property="og:locale" content="en_US">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Anas Mohamed El-Gezawy","url":"https://nselgezawy.github.io/NS_Portfolio/","image":"https://nselgezawy.github.io/NS_Portfolio/assets/profile.png","jobTitle":"AI Engineer","email":"mailto:nselgezawy@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Alexandria","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Menoufia University"},"sameAs":["https://github.com/NsElgezawy","https://www.linkedin.com/in/nselgezawy","https://www.kaggle.com/anasmelgezawy","https://huggingface.co/nselgezawy"]}
 </script>
-<script>
-/* Apply saved theme/mode before first paint to avoid a flash of the wrong theme */
-(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');var m=localStorage.getItem('specialMode');if(m==='creative')document.documentElement.classList.add('minecraft-mode');else if(m==='research')document.documentElement.classList.add('research-mode');var l=localStorage.getItem('lang');if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl';}}catch(e){}})();
-</script>
+<script src="theme.js"></script>
 
 <link rel="stylesheet" href="tailwind.css">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&family=Merriweather:wght@400;700;900&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Press+Start+2P&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -53,6 +50,7 @@
 <div class="nav-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="nav-row flex justify-between items-center py-3.5">
 <a href="#home" class="logo-mark" aria-label="Home">
+<span class="forest-mark" dir="ltr">NS</span>
 <svg class="logo-hex" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -64,8 +62,8 @@
 <text x="50" y="62" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="34" fill="#ffffff">NS</text>
 </svg>
 <span class="logo-pickaxe" aria-hidden="true">&#9935;&#65039;</span>
-<span class="logo-pulse"></span>
-<span class="mc-indicator" aria-hidden="true" title="Creative Mode active"></span>
+
+
 <span class="logo-text hidden sm:inline">Anas <span>El-Gezawy</span></span>
 <span class="logo-research-text">NS <span class="logo-research-divider">|</span> Research Portfolio</span>
 </a>
@@ -150,9 +148,27 @@
 
 <main id="main">
 <!-- Hero Section -->
-<section id="home" class="min-h-screen gradient-bg grid-overlay flex items-center justify-center relative overflow-hidden">
-<div class="glow-orb w-72 h-72 bg-[var(--accent)] top-10 left-10"></div>
-<div class="glow-orb w-96 h-96 bg-[var(--primary)] bottom-0 right-0" style="animation-delay:2s;"></div>
+<section id="home">
+<div class="forest-intro">
+<div class="intro-copy">
+<h1><span>Anas Mohamed</span><span>El-Gezawy</span></h1>
+<h2>AI Engineer</h2>
+<p>I build AI tools that help support teams answer customers, quality engineers spot manufacturing defects, and researchers analyze Arabic text.</p>
+<div class="actions">
+<a href="#projects" class="primary"><span>Explore projects</span><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+<a href="assets/Anas%27%20Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h5"/></svg><span>View CV</span></a>
+</div>
+<div class="intro-links"><a href="recruiter.html">Recruiter Mode</a><button data-palette>Ctrl + K</button><a href="assets/Anas%27%20Resume.pdf" download>Download Resume</a></div>
+</div>
+<figure>
+<img fetchpriority="high" width="560" height="603" src="assets/optimized/profile.webp" alt="Anas Mohamed El-Gezawy">
+<div class="stat"><b>20+</b><span>AI projects</span></div>
+<div class="stat"><b>3+</b><span>Internships</span></div>
+<div class="stat"><b>10+</b><span>Certifications</span></div>
+<div class="stat"><b>2+</b><span>Years learning AI</span></div>
+</figure>
+</div>
+<div class="special-intro min-h-screen gradient-bg grid-overlay flex items-center justify-center relative overflow-hidden">
 <div class="relative z-10 text-center text-white px-4 pt-24 pb-16 max-w-5xl mx-auto">
 <div class="fade-in">
 <span id="creative-badge">&#127918; Creative Mode Enabled</span>
@@ -163,9 +179,7 @@ Anas Mohamed El-Gezawy
 <h2 class="text-xl md:text-2xl font-light mb-2 text-blue-100">
 Building Explainable AI Systems for Real-World Impact
 </h2>
-<div class="text-xl md:text-2xl font-semibold font-mono mb-6 h-8 flex items-center justify-center">
-<span id="typing-text"></span><span class="typing-cursor">&nbsp;</span>
-</div>
+
 <p class="text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed text-blue-50">
 AI engineer and final-year Artificial Intelligence student specializing in Natural Language Processing and
 Computer Vision, with hands-on experience turning research into deployed, real-world applications.
@@ -205,8 +219,6 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 </div>
 </div>
 </div>
-<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-<i class="fas fa-chevron-down text-white text-2xl" aria-hidden="true"></i>
 </div>
 </section>
 
@@ -269,7 +281,7 @@ Computer Vision, with hands-on experience turning research into deployed, real-w
 <h2 class="text-4xl font-bold font-display mb-4">About Me</h2>
 <div class="section-divider mx-auto"></div>
 </div>
-<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="about-layout grid md:grid-cols-2 gap-12 items-center">
 <!-- Profile Image -->
 <div class="fade-in">
 <div class="w-72 h-72 md:w-80 md:h-80 mx-auto relative">
@@ -689,15 +701,15 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <p class="text-muted mt-4">Live stats pulled from <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="text-[var(--primary)] hover:underline">github.com/NsElgezawy</a></p>
 </div>
 <div class="grid md:grid-cols-2 gap-6 mb-6">
-<div class="gh-stat-card fade-in">
-<img src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&count_private=true&hide_border=true&title_color=007D9C&icon_color=4F46E5&text_color=5B6770&bg_color=00000000" alt="GitHub stats for NsElgezawy" loading="lazy" decoding="async">
+<div class="gh-stat-card dashboard-stat fade-in">
+<img src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&count_private=true&hide_border=true&title_color=236449&icon_color=385F49&text_color=5B6770&bg_color=00000000" alt="GitHub stats for NsElgezawy" loading="lazy" decoding="async">
 </div>
-<div class="gh-stat-card fade-in">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true&title_color=007D9C&text_color=5B6770&bg_color=00000000" alt="Most used languages for NsElgezawy" loading="lazy" decoding="async">
+<div class="gh-stat-card dashboard-stat fade-in">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true&title_color=236449&text_color=5B6770&bg_color=00000000" alt="Most used languages for NsElgezawy" loading="lazy" decoding="async">
 </div>
 </div>
-<div class="gh-stat-card fade-in">
-<img src="https://streak-stats.demolab.com/?user=NsElgezawy&hide_border=true&background=00000000&ring=007D9C&fire=4F46E5&currStreakLabel=007D9C" alt="GitHub streak stats for NsElgezawy" loading="lazy" decoding="async">
+<div class="gh-stat-card dashboard-stat fade-in">
+<img src="https://streak-stats.demolab.com/?user=NsElgezawy&hide_border=true&background=00000000&ring=236449&fire=385F49&currStreakLabel=236449" alt="GitHub streak stats for NsElgezawy" loading="lazy" decoding="async">
 </div>
 </div>
 </section>
@@ -1023,14 +1035,14 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 </div>
 
 <div class="gh-stat-card mb-10 fade-in">
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NsElgezawy&theme=minimal&hide_border=true&bg_color=00000000&color=007D9C&line=4F46E5&point=007D9C" alt="GitHub contribution activity graph for NsElgezawy" loading="lazy" decoding="async">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NsElgezawy&theme=minimal&hide_border=true&bg_color=00000000&color=236449&line=385F49&point=236449" alt="GitHub contribution activity graph for NsElgezawy" loading="lazy" decoding="async">
 </div>
 
 <div class="gh-stat-card gh-calendar-card mb-10 fade-in">
 <h3 class="text-xl font-bold mb-1 px-3 pt-3">Contribution Calendar</h3>
 <p class="text-sm text-muted mb-3 px-3">Live from GitHub — updated daily</p>
 <div class="gh-calendar-scroll" dir="ltr">
-<img src="https://ghchart.rshah.org/007D9C/NsElgezawy" alt="GitHub contribution calendar for NsElgezawy" loading="lazy" decoding="async">
+<img src="https://ghchart.rshah.org/236449/NsElgezawy" alt="GitHub contribution calendar for NsElgezawy" loading="lazy" decoding="async">
 </div>
 </div>
 
@@ -1040,7 +1052,7 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 <ul class="space-y-3 text-sm text-muted">
 <li class="flex items-start"><i class="fas fa-code-branch text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Maintains and publishes all major projects publicly on <a href="https://github.com/NsElgezawy" target="_blank" rel="noopener" class="text-[var(--primary)] hover:underline">GitHub</a></li>
 <li class="flex items-start"><i class="fas fa-code-pull-request text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Active contributor to peer and university project repositories</li>
-<li class="flex items-start"><i class="fas fa-star text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Repositories span NLP, Computer Vision, and Reinforcement Learning</li>
+<li class="flex items-start"><i class="fas fa-code-branch text-[var(--primary)] mr-3 mt-1" aria-hidden="true"></i>Repositories span NLP, Computer Vision, and Reinforcement Learning</li>
 </ul>
 </div>
 <div class="fade-in card p-6">
@@ -1058,8 +1070,6 @@ detection in criminal interrogations, combining NLP, Knowledge Graphs, and Graph
 
 <!-- Contact Section -->
 <section id="contact" class="relative py-20 gradient-bg grid-overlay overflow-hidden">
-<div class="glow-orb w-80 h-80 bg-[var(--accent)] -top-10 -left-10"></div>
-<div class="glow-orb w-96 h-96 bg-[var(--primary)] -bottom-10 -right-10" style="animation-delay:3s;"></div>
 <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
 
 <!-- CTA Banner -->
